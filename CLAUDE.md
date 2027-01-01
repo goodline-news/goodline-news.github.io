@@ -1,6 +1,6 @@
 # Goodline: how to write an update
 
-Goodline is a calm positive-news site: https://goodline-news.github.io. New stories go live every Monday and Thursday. Nikola directs it and does no weekly work, so finish the job without asking him.
+Goodline is a calm positive-news site: https://goodline-news.github.io. New stories go live every Monday and Thursday. Nobody is watching the run, so finish the job without asking questions.
 
 An update only adds story files. Never change `index.html`, `tools/` or this file during an update.
 
@@ -57,4 +57,4 @@ An update is `{"when": "Monday 4 January", "stories": [...]}`. Each story:
 `updates/update-2026-12-31.json` shows the length and tone to aim for.
 
 ## Pictures
-Nikola's illustrations are in `illustrations/`. `illustrations/index.json` lists every key with what it suits. Pick the key that fits the heart of the story, so a reader sees the link at once. Don't use one twice in an update, avoid those in the last two updates when another fits as well, and keep similar colors from sitting side by side.
+Goodline's own illustrations are in `illustrations/`. `illustrations/index.json` lists every key with what it suits. Pick the key that fits the heart of the story, so a reader sees the link at once. Don't use one twice in an update, avoid those in the last two updates when another fits as well, and keep similar colors from sitting side by side.
