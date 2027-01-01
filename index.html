@@ -95,6 +95,8 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 34px;padding
 .done .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px var(--gap)}
 .done h2{font-size:clamp(27px,2.75vw,40px);line-height:1.12;letter-spacing:-.028em}
 .done h2+p{margin-top:10px;color:var(--soft)}.done .small{margin-top:14px}
+.tip{margin-top:26px;max-width:400px}.tip a{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:14px;padding:0 20px 0 16px;border-radius:3px;background:var(--ink);color:var(--page);font-weight:600;text-decoration:none;transition:transform .15s}
+.tip a:hover{text-decoration:underline;text-underline-offset:4px}.tip a:active{transform:translateY(1px)}.tip a:focus-visible{outline:2px solid var(--dot);outline-offset:3px}.tip svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:700px){.done .wrap{grid-template-columns:1fr}}
 </style>
 <style>
@@ -111,7 +113,8 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 34px;padding
 </style>
 <section class="wrap past" id="past"><h2>More good news</h2><div class="shelf" id="shelf"></div></section>
 <footer class="done"><div class="wrap">
-  <div><h2>That’s everything for now.</h2><p>New stories every Monday and Thursday.</p></div>
+  <div><h2>That’s everything for now.</h2><p>New stories every Monday and Thursday.</p>
+  <div class="tip" id="tip" hidden><p>Goodline is free, with no ads. If a story made your day better, you can help keep it going.</p><a target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 9.500h12v5.500a4.500 4.500 0 0 1-4.500 4.500H9a4.500 4.500 0 0 1-4.500-4.500zM16.500 11h1.200a2.400 2.400 0 0 1 0 4.800h-1.300M8.500 3.500c-.9 1 .9 2 0 3M12.500 3.500c-.9 1 .9 2 0 3"/></svg>Support Goodline on Patreon</a></div></div>
   <div><p>We pick progress that helps people: better health, new science and easier lives. Every story links to the original report.</p><p class="small">Claude, an AI, writes the summaries from the linked reports. If something matters to you, read the original.</p></div>
 </div></footer>
 
@@ -228,6 +231,9 @@ stork:R(-9,-9,420,320,C.mist)+O(84,86,30,C.straw)+P('M-9 236C90 206 180 226 270 
  +P('M262 186C258 168 270 158 284 162C292 150 300 152 303 160L318 164L303 168C302 178 296 184 288 188Z',C.chalk)
 };
 /* Your illustrations: add a file here and every story with that key uses it, e.g. lungs:'art/lungs.webp'. 4:3, subject near the centre. */
+/* Paste the Patreon page link here and the support button appears in the footer */
+const PATREON='';
+if(PATREON){$('tip').hidden=false;$('tip').querySelector('a').href=PATREON}
 let FILES={};
 const TINT={cells:'var(--clay)',baby:'#33465C',lungs:'#3C6A70',pill:'#6D5970',debt:'#46604D',vaccine:'#33465C',elders:'var(--clay)',clinic:'#46604D',air:'#24474F',tools:'#6D5970',school:'var(--clay)',lab:'#24474F',sun:'#B0803A',mosquito:'var(--clay)',journey:'#33465C',heart:'#6D5970'};
 const art=k=>FILES[k]?`<img src="${FILES[k].src}" alt="" width="1008" height="756" decoding="async" style="background:${FILES[k].color}">`:!A[k]?`<div class="slot" style="background:${TINT[k]||'#3C6A70'}"></div>`:`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g filter="url(#cut)">${A[k]}</g></svg>`;
