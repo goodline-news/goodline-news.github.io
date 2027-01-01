@@ -1,1 +1,282 @@
-{}
+{
+ "air": {
+  "src": "illustrations/air.webp",
+  "color": "#24474F",
+  "suits": "clean air, less pollution"
+ },
+ "baby": {
+  "src": "illustrations/baby.webp",
+  "color": "#33465C",
+  "suits": "newborns, premature babies"
+ },
+ "battery": {
+  "src": "illustrations/battery.webp",
+  "color": "#33465C",
+  "suits": "batteries, stored energy"
+ },
+ "bees": {
+  "src": "illustrations/bees.webp",
+  "color": "#7A5A32",
+  "suits": "bees, farming without chemicals, nature"
+ },
+ "bicycle": {
+  "src": "illustrations/bicycle.webp",
+  "color": "#46604D",
+  "suits": "cycling, clean travel, family life"
+ },
+ "blood": {
+  "src": "illustrations/blood.webp",
+  "color": "#8A5443",
+  "suits": "blood tests, blood donation, blood disorders"
+ },
+ "bowl": {
+  "src": "illustrations/bowl.webp",
+  "color": "#3C6A70",
+  "suits": "food, hunger, allergies, nutrition"
+ },
+ "brain": {
+  "src": "illustrations/brain.webp",
+  "color": "#33465C",
+  "suits": "brain health, dementia, mental health science"
+ },
+ "bridge": {
+  "src": "illustrations/bridge.webp",
+  "color": "#24474F",
+  "suits": "peace, people reconnecting"
+ },
+ "bus": {
+  "src": "illustrations/bus.webp",
+  "color": "#8A5443",
+  "suits": "buses, cheap or free public transport"
+ },
+ "cells": {
+  "src": "illustrations/cells.webp",
+  "color": "#8A5443",
+  "suits": "cells, cancer science, immune system"
+ },
+ "chair": {
+  "src": "illustrations/chair.webp",
+  "color": "#7A5A32",
+  "suits": "repair, reuse, less waste"
+ },
+ "clinic": {
+  "src": "illustrations/clinic.webp",
+  "color": "#46604D",
+  "suits": "clinics, hospitals, access to care"
+ },
+ "comfort": {
+  "src": "illustrations/comfort.webp",
+  "color": "#6D5970",
+  "suits": "mental health, loneliness, care at home"
+ },
+ "computer": {
+  "src": "illustrations/computer.webp",
+  "color": "#33465C",
+  "suits": "computers, software, internet access"
+ },
+ "debt": {
+  "src": "illustrations/debt.webp",
+  "color": "#46604D",
+  "suits": "debt cancelled, bills and fees removed"
+ },
+ "discovery": {
+  "src": "illustrations/discovery.webp",
+  "color": "#8A5443",
+  "suits": "fossils, archaeology, surprising finds"
+ },
+ "dna": {
+  "src": "illustrations/dna.webp",
+  "color": "#33465C",
+  "suits": "genes, gene therapy, inherited illness"
+ },
+ "dog": {
+  "src": "illustrations/dog.webp",
+  "color": "#46604D",
+  "suits": "guide dogs, sight loss, animals helping people"
+ },
+ "elders": {
+  "src": "illustrations/elders.webp",
+  "color": "#8A5443",
+  "suits": "longer lives, older people"
+ },
+ "eye": {
+  "src": "illustrations/eye.webp",
+  "color": "#8A5443",
+  "suits": "sight and eye treatment"
+ },
+ "forest": {
+  "src": "illustrations/forest.webp",
+  "color": "#46604D",
+  "suits": "forests, land and wildlife recovering"
+ },
+ "hands": {
+  "src": "illustrations/hands.webp",
+  "color": "#46604D",
+  "suits": "community, volunteering, tree planting"
+ },
+ "hearing": {
+  "src": "illustrations/hearing.webp",
+  "color": "#3C6A70",
+  "suits": "hearing and deafness"
+ },
+ "heart": {
+  "src": "illustrations/heart.webp",
+  "color": "#6D5970",
+  "suits": "heart disease, kindness, donation"
+ },
+ "home": {
+  "src": "illustrations/home.webp",
+  "color": "#8A5443",
+  "suits": "housing, homelessness, safe shelter"
+ },
+ "journey": {
+  "src": "illustrations/journey.webp",
+  "color": "#33465C",
+  "suits": "refugees, families returning home"
+ },
+ "lab": {
+  "src": "illustrations/lab.webp",
+  "color": "#24474F",
+  "suits": "lab research, scanners, medical technology"
+ },
+ "lungs": {
+  "src": "illustrations/lungs.webp",
+  "color": "#3C6A70",
+  "suits": "breathing, lung disease"
+ },
+ "microbes": {
+  "src": "illustrations/microbes.webp",
+  "color": "#46604D",
+  "suits": "germs, antibiotics, gut health"
+ },
+ "mobility": {
+  "src": "illustrations/mobility.webp",
+  "color": "#46604D",
+  "suits": "disability, prosthetics, accessibility"
+ },
+ "mosquito": {
+  "src": "illustrations/mosquito.webp",
+  "color": "#33465C",
+  "suits": "malaria, dengue, mosquito-borne disease"
+ },
+ "mother": {
+  "src": "illustrations/mother.webp",
+  "color": "#8A5443",
+  "suits": "pregnancy, birth, mothers' health"
+ },
+ "orchard": {
+  "src": "illustrations/orchard.webp",
+  "color": "#46604D",
+  "suits": "farming, land made safe, harvests"
+ },
+ "otter": {
+  "src": "illustrations/otter.webp",
+  "color": "#46604D",
+  "suits": "wildlife, rivers"
+ },
+ "pill": {
+  "src": "illustrations/pill.webp",
+  "color": "#6D5970",
+  "suits": "medicines, new drugs"
+ },
+ "playground": {
+  "src": "illustrations/playground.webp",
+  "color": "#7A5A32",
+  "suits": "childhood, parks, play"
+ },
+ "rescue": {
+  "src": "illustrations/rescue.webp",
+  "color": "#3C6A70",
+  "suits": "rescue, disaster help, emergency care"
+ },
+ "robot": {
+  "src": "illustrations/robot.webp",
+  "color": "#33465C",
+  "suits": "robots, useful AI, assistive machines"
+ },
+ "running": {
+  "src": "illustrations/running.webp",
+  "color": "#46604D",
+  "suits": "exercise, healthy ageing"
+ },
+ "savings": {
+  "src": "illustrations/savings.webp",
+  "color": "#8A5443",
+  "suits": "money, lower prices, income support"
+ },
+ "school": {
+  "src": "illustrations/school.webp",
+  "color": "#8A5443",
+  "suits": "schools, learning, books"
+ },
+ "sea": {
+  "src": "illustrations/sea.webp",
+  "color": "#3C6A70",
+  "suits": "clean water, sanitation"
+ },
+ "sleep": {
+  "src": "illustrations/sleep.webp",
+  "color": "#6D5970",
+  "suits": "sleep, rest, recovery at home"
+ },
+ "space": {
+  "src": "illustrations/space.webp",
+  "color": "#33465C",
+  "suits": "space, astronomy"
+ },
+ "stork": {
+  "src": "illustrations/stork.webp",
+  "color": "#8A5443",
+  "suits": "birds and wildlife returning"
+ },
+ "sun": {
+  "src": "illustrations/sun.webp",
+  "color": "#7A5A32",
+  "suits": "solar and wind power"
+ },
+ "surgery": {
+  "src": "illustrations/surgery.webp",
+  "color": "#24474F",
+  "suits": "operations, transplants, surgeons"
+ },
+ "teeth": {
+  "src": "illustrations/teeth.webp",
+  "color": "#3C6A70",
+  "suits": "dental care"
+ },
+ "tools": {
+  "src": "illustrations/tools.webp",
+  "color": "#6D5970",
+  "suits": "skills, training, building"
+ },
+ "town": {
+  "src": "illustrations/town.webp",
+  "color": "#33465C",
+  "suits": "towns, electricity, communities"
+ },
+ "train": {
+  "src": "illustrations/train.webp",
+  "color": "#3C6A70",
+  "suits": "trains, long-distance travel"
+ },
+ "turtle": {
+  "src": "illustrations/turtle.webp",
+  "color": "#7A5A32",
+  "suits": "sea turtles, protected species"
+ },
+ "vaccine": {
+  "src": "illustrations/vaccine.webp",
+  "color": "#33465C",
+  "suits": "vaccines, children's health"
+ },
+ "whale": {
+  "src": "illustrations/whale.webp",
+  "color": "#24474F",
+  "suits": "oceans and sea life"
+ },
+ "work": {
+  "src": "illustrations/work.webp",
+  "color": "#3C6A70",
+  "suits": "jobs, small business"
+ }
+}

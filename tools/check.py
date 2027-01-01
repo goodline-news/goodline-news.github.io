@@ -6,7 +6,7 @@ import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT = {'headline': 85, 'lead': 45, 'reason': 110, 'number': 9, 'numberLabel': 100, 'why': 330, 'who': 180, 'next': 260, 'source': 50}
-ART = 'cells baby lungs pill elders clinic air tools school lab sun mosquito debt vaccine journey heart sea train chair eye town otter bus bowl orchard stork'.split()
+ART = json.loads((ROOT / 'illustrations/index.json').read_text('utf-8'))
 skip = [l.strip() for l in pathlib.Path(sys.argv[3]).read_text('utf-8').splitlines() if l.strip() and not l.startswith('#')]
 SKIP = re.compile(r'(?<!\w)(?:' + '|'.join(map(re.escape, skip)) + r')(?!\w)', re.I)
 nums = lambda t: {n.replace(',', '') for n in re.findall(r'\d[\d,]*(?:\.\d+)?', t)}
@@ -33,5 +33,6 @@ for i, s in enumerate(S, 1):
     if re.search(r'[<>]|https?:', body): say('has code or a link in the text')
     if s.get('url') not in notes: say('no notes from the original, so it was not read')
     elif miss := nums(body) - nums(str(notes[s['url']])): say('numbers not in the original: ' + ', '.join(sorted(miss)))
+if len({s.get('art') for s in S}) < len(S): bad.append('the same picture is used twice')
 print('\n'.join(bad) if bad else f'All checks passed for {len(S)} stories')
 sys.exit(bool(bad))

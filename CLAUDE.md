@@ -40,7 +40,7 @@ An update is `{"when": "Monday 4 January", "stories": [...]}`. Each story:
 | Field | What it holds | Most characters |
 |---|---|---|
 | topic | Health, Science or Easier lives | |
-| art | picture key, from the list below | |
+| art | picture key, see Pictures | |
 | month, year | when it happened: "January", 2027 | |
 | headline | the good news itself | 85 |
 | lead | bold start of the card line | 45 |
@@ -57,6 +57,4 @@ An update is `{"when": "Monday 4 January", "stories": [...]}`. Each story:
 `updates/update-2026-12-31.json` shows the length and tone to aim for.
 
 ## Pictures
-Choose the closest key: cells, baby, lungs, pill, elders, clinic, air, tools, school, lab, sun, mosquito, debt, vaccine, journey, heart, sea, train, chair, eye, town, otter, bus, bowl, orchard, stork. Don't use one twice in an update.
-
-Nikola's own drawings go in `illustrations/` and are listed in `illustrations/index.json`, such as `{"baby": "illustrations/baby.jpg"}`.
+Nikola's illustrations are in `illustrations/`. `illustrations/index.json` lists every key with what it suits. Pick the key that fits the heart of the story, so a reader sees the link at once. Don't use one twice in an update, avoid those in the last two updates when another fits as well, and keep similar colors from sitting side by side.
