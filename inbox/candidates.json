@@ -1,1 +1,540 @@
-{"collected":"","sites":[],"candidates":[]}
+{
+"collected": "2027-01-01 15:40 UTC",
+"sites": [
+{
+"site": "Positive News",
+"problem": "HTTPError 403"
+},
+{
+"site": "Good News Network",
+"read": 50,
+"kept": 10
+},
+{
+"site": "Fix the News",
+"read": 20,
+"kept": 1
+},
+{
+"site": "Reasons to be Cheerful",
+"read": 10,
+"kept": 3
+},
+{
+"site": "Squirrel News",
+"read": 10,
+"kept": 4
+},
+{
+"site": "Science News",
+"read": 20,
+"kept": 6
+},
+{
+"site": "Quanta Magazine",
+"read": 5,
+"kept": 1
+},
+{
+"site": "Knowable Magazine",
+"read": 20,
+"kept": 1
+},
+{
+"site": "The Conversation",
+"read": 50,
+"kept": 7
+},
+{
+"site": "Our World in Data",
+"read": 10,
+"kept": 0
+},
+{
+"site": "NASA",
+"read": 10,
+"kept": 10
+},
+{
+"site": "MIT News",
+"read": 50,
+"kept": 10
+},
+{
+"site": "UN News health",
+"read": 30,
+"kept": 2
+},
+{
+"site": "WHO",
+"read": 83,
+"kept": 0
+},
+{
+"site": "EurekAlert medicine",
+"problem": "HTTPError 404"
+},
+{
+"site": "ScienceDaily health",
+"read": 60,
+"kept": 10
+}
+],
+"candidates": [
+{
+"title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+"url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-25",
+"score": 3.3
+},
+{
+"title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+"url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+"site": "Good News Network",
+"date": "2026-12-30",
+"score": 2.8
+},
+{
+"title": "How low should your blood pressure go? Researchers make the case for going lower",
+"url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-30",
+"score": 2.8
+},
+{
+"title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+"url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-30",
+"score": 2.8
+},
+{
+"title": "Good News in History, December 29",
+"url": "https://www.goodnewsnetwork.org/events061229/",
+"site": "Good News Network",
+"date": "2026-12-29",
+"score": 2.7
+},
+{
+"title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+"url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-29",
+"score": 2.7
+},
+{
+"title": "A common mineral may hold the key to shutting down gut inflammation",
+"url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-28",
+"score": 2.6
+},
+{
+"title": "A common eye health supplement could supercharge cancer treatments",
+"url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-28",
+"score": 2.6
+},
+{
+"title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+"url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+"site": "Good News Network",
+"date": "2026-12-27",
+"score": 2.5
+},
+{
+"title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+"url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+"site": "Good News Network",
+"date": "2026-12-25",
+"score": 2.3
+},
+{
+"title": "Pancreatic cancer research leapt forward in 2026",
+"url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
+"site": "Science News",
+"date": "2026-12-24",
+"score": 2.2
+},
+{
+"title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+"url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+"site": "Good News Network",
+"date": "2027-01-01",
+"score": 2.0
+},
+{
+"title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+"url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+"site": "Good News Network",
+"date": "2027-01-01",
+"score": 2.0
+},
+{
+"title": "Why Teens Are Becoming Doulas",
+"url": "https://reasonstobecheerful.world/gen-z-doulas/",
+"site": "Reasons to be Cheerful",
+"date": "2027-01-01",
+"score": 2.0
+},
+{
+"title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+"url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+"site": "ScienceDaily health",
+"date": "2027-01-01",
+"score": 2.0
+},
+{
+"title": "The Year People Showed Up: 10 Stories of Kindness From 2026",
+"url": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+"site": "Good News Network",
+"date": "2026-12-31",
+"score": 1.9
+},
+{
+"title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+"url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-31",
+"score": 1.9
+},
+{
+"title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+"url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+"site": "Good News Network",
+"date": "2026-12-30",
+"score": 1.8
+},
+{
+"title": "Good News in History, December 30",
+"url": "https://www.goodnewsnetwork.org/events061230/",
+"site": "Good News Network",
+"date": "2026-12-30",
+"score": 1.8
+},
+{
+"title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+"url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-30",
+"score": 1.8
+},
+{
+"title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+"url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+"site": "Good News Network",
+"date": "2026-12-29",
+"score": 1.7
+},
+{
+"title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+"url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+"site": "ScienceDaily health",
+"date": "2026-12-26",
+"score": 1.4
+},
+{
+"title": "Best of December: Free lunch for Bangladeshi primary student, rising literacy and life expectancy",
+"url": "https://squirrel-news.net/news/best-of-december-free-lunch-for-bangladeshi-primary-student-rising-literacy-and-life-expectancy/",
+"site": "Squirrel News",
+"date": "2026-12-23",
+"score": 1.1
+},
+{
+"title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+"url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+"site": "NASA",
+"date": "2027-01-01",
+"score": 1.0
+},
+{
+"title": "The Year in Cheer",
+"url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+"site": "Reasons to be Cheerful",
+"date": "2026-12-31",
+"score": 0.9
+},
+{
+"title": "What’s Up: January 2027 Skywatching Tips from NASA",
+"url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+"site": "NASA",
+"date": "2026-12-31",
+"score": 0.9
+},
+{
+"title": "APOD: 2026 December 31 – A Year of Launches",
+"url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+"site": "NASA",
+"date": "2026-12-31",
+"score": 0.9
+},
+{
+"title": "MIT at COP31: Progress beyond the negotiating table",
+"url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+"site": "MIT News",
+"date": "2026-12-24",
+"score": 0.2
+},
+{
+"title": "Reasons to be Cheerful’s 2026 Annual Report",
+"url": "https://reasonstobecheerful.world/2026-annual-report/",
+"site": "Reasons to be Cheerful",
+"date": "2026-12-23",
+"score": 0.1
+},
+{
+"title": "The Year Mathematics Changed Forever",
+"url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+"site": "Quanta Magazine",
+"date": "2026-12-23",
+"score": 0.1
+},
+{
+"title": "A magical night: MIT music ensembles perform for the New England Patriots and their fans",
+"url": "https://news.mit.edu/2026/mit-music-ensembles-perform-for-new-england-patriots-and-fans-1223",
+"site": "MIT News",
+"date": "2026-12-23",
+"score": 0.1
+},
+{
+"title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+"url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+"site": "MIT News",
+"date": "2026-12-23",
+"score": 0.1
+},
+{
+"title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+"url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+"site": "UN News health",
+"date": "2026-12-23",
+"score": 0.1
+},
+{
+"title": "2027 and Still Counting",
+"url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+"site": "NASA",
+"date": "2027-01-01",
+"score": -0.0
+},
+{
+"title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+"url": "https://www.nasa.gov/news-release/nasa/",
+"site": "NASA",
+"date": "2027-01-01",
+"score": -0.1
+},
+{
+"title": "Artemis III SLS Short Stack Rolls Out",
+"url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+"site": "NASA",
+"date": "2026-12-31",
+"score": -0.1
+},
+{
+"title": "Counting Down to 2027: One",
+"url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+"site": "NASA",
+"date": "2026-12-31",
+"score": -0.1
+},
+{
+"title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+"url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+"site": "MIT News",
+"date": "2026-12-31",
+"score": -0.1
+},
+{
+"title": "Handmade",
+"url": "https://substack.fixthenews.com/p/handmade",
+"site": "Fix the News",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "2026 in review: 313 stories about solutions and progress",
+"url": "https://squirrel-news.net/news/2026-in-review-313-stories-about-solutions-and-progress/",
+"site": "Squirrel News",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "This year’s fossil finds make us glad we’re living in 2026",
+"url": "https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs",
+"site": "Science News",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+"url": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+"site": "The Conversation",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "Across Russia and Ukraine, women are leading efforts to bring captured family members home",
+"url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+"site": "The Conversation",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "2026 NASA Engineering & Safety Center Honor Awards",
+"url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+"site": "NASA",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+"url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+"site": "NASA",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+"url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+"site": "NASA",
+"date": "2026-12-30",
+"score": -0.2
+},
+{
+"title": "These 2026 findings are preliminary, but could have huge impacts",
+"url": "https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings",
+"site": "Science News",
+"date": "2026-12-29",
+"score": -0.3
+},
+{
+"title": "Italian town to vote on giving bees rights, traffic NO₂ pollution halves in UK cities, 17,000 acres returned to Yaquis",
+"url": "https://squirrel-news.net/news/italian-town-to-vote-on-giving-bees-rights-traffic-no%e2%82%82-pollution-halves-in-uk-cities-17000-acres-returned-to-yaquis/",
+"site": "Squirrel News",
+"date": "2026-12-28",
+"score": -0.4
+},
+{
+"title": "In 2026, AI agents got better at doing tasks. What comes next?",
+"url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
+"site": "Science News",
+"date": "2026-12-28",
+"score": -0.4
+},
+{
+"title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+"url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+"site": "The Conversation",
+"date": "2026-12-28",
+"score": -0.4
+},
+{
+"title": "Why has the US attacked Cuba and what could happen next?",
+"url": "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638",
+"site": "The Conversation",
+"date": "2026-12-28",
+"score": -0.4
+},
+{
+"title": "12 reasons to be optimistic about global health in 2027",
+"url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+"site": "UN News health",
+"date": "2026-12-28",
+"score": -0.4
+},
+{
+"title": "Christmas greetings from Squirrel News",
+"url": "https://squirrel-news.net/news/christmas-greetings-from-squirrel-news-3/",
+"site": "Squirrel News",
+"date": "2026-12-25",
+"score": -0.7
+},
+{
+"title": "Surfacing the hidden architecture of synapses",
+"url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+"site": "MIT News",
+"date": "2026-12-24",
+"score": -0.8
+},
+{
+"title": "MIT engineers turn plastic waste into food ingredients",
+"url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+"site": "MIT News",
+"date": "2026-12-24",
+"score": -0.8
+},
+{
+"title": "Wage inequality among members hinders unions",
+"url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+"site": "MIT News",
+"date": "2026-12-24",
+"score": -0.8
+},
+{
+"title": "We loved meeting these 6 species this year",
+"url": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
+"site": "Science News",
+"date": "2026-12-23",
+"score": -0.9
+},
+{
+"title": "Return of the little brown bat?",
+"url": "https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome",
+"site": "Knowable Magazine",
+"date": "2026-12-23",
+"score": -0.9
+},
+{
+"title": "Why we can’t get enough of dystopian stories",
+"url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+"site": "The Conversation",
+"date": "2026-12-23",
+"score": -0.9
+},
+{
+"title": "Dinosaurs: the best of 2026 research",
+"url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+"site": "The Conversation",
+"date": "2026-12-23",
+"score": -0.9
+},
+{
+"title": "Physicists use light to “see” an atom, without actually illuminating it",
+"url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+"site": "MIT News",
+"date": "2026-12-23",
+"score": -0.9
+},
+{
+"title": "Study may explain how the adult brain can learn new information quickly",
+"url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+"site": "MIT News",
+"date": "2026-12-23",
+"score": -0.9
+},
+{
+"title": "This fish’s cells can be turned into tiny lasers",
+"url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
+"site": "Science News",
+"date": "2026-12-22",
+"score": -1.0
+},
+{
+"title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+"url": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
+"site": "The Conversation",
+"date": "2026-12-23",
+"score": -1.0
+},
+{
+"title": "MIT community in 2026: A year in review",
+"url": "https://news.mit.edu/2026/mit-community-year-review-1222",
+"site": "MIT News",
+"date": "2026-12-22",
+"score": -1.0
+}
+]
+}
