@@ -1,0 +1,117 @@
+{
+ "when": "Monday 4 January",
+ "stories": [
+  {
+   "topic": "Health",
+   "art": "running",
+   "month": "December",
+   "year": 2026,
+   "headline": "A year of exercise nearly halved the time hearts spent out of rhythm",
+   "lead": "Moving more calmed unsteady hearts.",
+   "reason": "People who trained also went to hospital less often for the condition.",
+   "number": "45%",
+   "numberLabel": "less time with an irregular heartbeat, compared with usual care alone",
+   "note": "The exercise was added to usual care.",
+   "why": "Atrial fibrillation makes the heart beat out of rhythm. This trial shows that guided exercise, on top of normal care, can give people more time with a steady heartbeat.",
+   "what": [
+    "Researchers in Norway followed 295 adults whose irregular heartbeat was not permanent. Their average age was 64, and none had been getting the recommended amount of exercise. About half joined a training programme for 12 months, with supervised sessions and online training at home.",
+    "The exercise group spent 3.9% of the time out of rhythm, against 7.1% for those who had usual care alone. They were also fitter and needed fewer heart rhythm procedures. Quality of life improved in both groups by a similar amount."
+   ],
+   "who": "Adults whose atrial fibrillation is not permanent, with support from their care team.",
+   "next": "If other countries see the same result, guided exercise could become a regular part of heart rhythm care.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+   "limits": "295 people, not blinded. Unclear if it applies to other groups or health systems. Published in The BMJ; BMJ page not opened."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "school",
+   "month": "September",
+   "year": 2026,
+   "headline": "More than 500,000 more children in England can now get free school meals",
+   "lead": "A proper lunch, with no bill.",
+   "reason": "Families save about £500 a year for each child.",
+   "number": "500,000",
+   "numberLabel": "more children, at least, who can now have a free school meal",
+   "note": "",
+   "why": "Children can have a proper meal at school without their parents having to pay. That is one less cost to worry about, and the money saved can go towards other things the family needs.",
+   "what": [
+    "Since 1 September, every child in England whose family receives Universal Credit, a benefit for people on low incomes, can have free school meals. It is the biggest widening of the scheme in more than a decade.",
+    "In a poll of parents, 70% said that paying for school lunches had made them worry about affording other things, such as school trips. And 60% said free meals would help with household debts. Families still need to apply."
+   ],
+   "who": "Children in England whose families receive Universal Credit, and the parents who pay for their lunches.",
+   "next": "If more families apply, and schools get enough money to cook good food, even more children could sit down to a free lunch.",
+   "source": "Sustain",
+   "url": "https://www.sustainweb.org/news/sept26-free-school-meals-expansion-universal-credit/",
+   "limits": "Families must apply, so some miss out. Schools say funding per meal is tight. Need for application comes from Sustain's December review."
+  },
+  {
+   "topic": "Science",
+   "art": "air",
+   "month": "December",
+   "year": 2026,
+   "headline": "A harmful traffic gas in UK cities has roughly halved in ten years",
+   "lead": "City air is getting cleaner.",
+   "reason": "Cleaner vehicles replacing older ones are the main reason.",
+   "number": "5%",
+   "numberLabel": "less of this traffic gas each year, roughly, compared with 2015 levels",
+   "note": "",
+   "why": "Nitrogen dioxide is a harmful gas from traffic. It is linked to around 20,000 early deaths in the UK each year, so every drop in it matters to people who live and walk beside busy roads.",
+   "what": [
+    "Scientists looked at 300 city sites across the UK and western Europe from 2015 to 2025. To find the part that came from traffic, they compared the air in weekday rush hours with the air at weekends.",
+    "Nearly all the UK sites improved. London had the steepest falls, up to 7.5% a year, and its low emission zones may be part of the reason. Cities in countries such as France, Germany and Spain followed a similar path.",
+    "There is still work to do. Many UK cities remain above the World Health Organization’s guideline, and progress may be starting to slow."
+   ],
+   "who": "People who live, work or go to school near busy roads in the UK and western Europe.",
+   "next": "As more old cars are replaced, the air could keep getting cleaner. Electric cars have made up around 27% of UK sales so far in 2026, up from 12% in 2021.",
+   "source": "University of Reading",
+   "url": "https://www.reading.ac.uk/news/2026/Research-News/Traffic-NO2-pollution-has-halved-in-UK-in-a-decade",
+   "limits": "Traffic share of NO2 only. Above WHO guideline in many cities. Slower falls in Northern England, Scotland and Wales."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "savings",
+   "month": "April",
+   "year": 2026,
+   "headline": "The UK has ended the two-child limit on family support",
+   "lead": "Help no longer stops at two children.",
+   "reason": "Larger families on low incomes can now get support for every child.",
+   "number": "450,000",
+   "numberLabel": "children expected to be lifted out of poverty, by the government’s estimate",
+   "note": "",
+   "why": "Families on low incomes can now get help for each of their children, not only the first two. That can make food, clothes and heating easier to afford.",
+   "what": [
+    "The two-child limit was removed from Universal Credit, a benefit for people on low incomes, in April 2026. The government expects the change to lift 450,000 children out of poverty by the end of this Parliament.",
+    "Healthy Start payments, which help with the cost of healthy food, went up in the same month for the first time since 2021. Eligible families now get £9.30 a week for a baby under one. The food campaign group Sustain says the rise still falls short of food prices."
+   ],
+   "who": "Families on low incomes with more than two children.",
+   "next": "If the estimate proves right, hundreds of thousands of children could grow up with less worry about money at home.",
+   "source": "Sustain",
+   "url": "https://www.sustainweb.org/blogs/dec26-2026-what-2026-gave-childrens-food-health/",
+   "limits": "450,000 is a government projection, not a measured result."
+  },
+  {
+   "topic": "Science",
+   "art": "forest",
+   "month": "December",
+   "year": 2026,
+   "headline": "Little brown bats are coming back after a deadly disease",
+   "lead": "Some bats are learning to survive.",
+   "reason": "Two caves in Wisconsin went from 29,000 bats to 102,000 in five years.",
+   "number": "102,000",
+   "numberLabel": "bats in two Wisconsin caves in 2026, up from 29,000 in 2021",
+   "note": "",
+   "why": "A disease wiped out 90% of these small, insect-eating bats in North America. Seeing some colonies grow again shows that nature can recover, and it gives the people protecting them cautious hope.",
+   "what": [
+    "White-nose syndrome is caused by a fungus that grows on sleeping bats. It wakes them in winter, so they burn the fat they need and can starve. It was first found in 2007 in a cave in New York State.",
+    "That same cave lost about 14,000 bats, and its numbers are now almost back to where they were. Scientists say the little brown bat is evolving to resist the fungus. The tougher bats carry less of it and wake less often.",
+    "People are helping too. In an old railway tunnel in Pennsylvania, a spray that stops the fungus from sprouting cut the disease by 66% over two years. Recovery is uneven, and many colonies are still struggling."
+   ],
+   "who": "Little brown bats, and the people across North America who work to protect wildlife.",
+   "next": "If the tougher bats keep passing on their resistance, more colonies could recover. What scientists learn could also help other bat species that are still in trouble.",
+   "source": "Knowable Magazine",
+   "url": "https://knowablemagazine.org/content/article/living-world/2026/bats-may-be-recovering-from-white-nose-syndrome",
+   "limits": "Varies by colony. Most susceptible species have not recovered. Fungus spreading west. Article does not discuss benefits to people."
+  }
+ ]
+}
