@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goodline</title>
+<meta name="description" content="Good news that helps people: better health, new science and easier lives. New stories every Monday and Thursday.">
+<meta property="og:title" content="Goodline"><meta property="og:description" content="Good news that helps people. New stories every Monday and Thursday."><meta property="og:type" content="website"><meta property="og:url" content="https://goodline-news.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%238A5443'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='21' fill='%23F6EAD3' text-anchor='middle'%3Eg%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..700&family=Spectral:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--page:#F6EAD3;--bar:#FFF8EA;--barline:rgb(120 84 40/.16);--tint:#D9B87C;--dot:#A3532F;--clay:#8A5443;--veil:radial-gradient(90% 90% at 50% 20%,rgb(94 58 24/.42),rgb(34 18 6/.74));--ink:#2F2720;--soft:#665543;--rule:#DAC7A4;--sel:#EBD9B8;--dim:sepia(.14) saturate(1.04);
+  --lamp:radial-gradient(120% 85vh at 50% -12vh,#FFF9EA 0,#FCF1DB 34%,rgb(246 234 211/0) 78%),radial-gradient(150% 120% at 50% 30%,rgb(214 172 108/0) 55%,rgb(196 146 80/.2) 100%);
+  --sheet:#FDF6E7;--sheet-ink:#2B241D;--sheet-soft:#665543;--sheet-rule:#DCCBAB;--sheet-wash:#F0E0C1;--edge1:#EFDFC0;--edge2:#DFCBA4;
+  --head:Spectral,Georgia,serif;--ui:Manrope,system-ui,sans-serif;--gut:clamp(18px,3.6vw,52px);--gap:clamp(16px,2.2vw,30px)}
+:root[data-theme=dark]{color-scheme:dark;--page:#18242F;--bar:#22313E;--barline:rgb(255 226 184/.13);--tint:#8A6C44;--dot:#F2BE7E;--ink:#F8ECD6;--soft:#B9C2C4;--rule:#33434F;--sel:#273745;--clay:#A4636B;--dim:brightness(.9) saturate(.96);
+  --lamp:radial-gradient(70% 62vh at 50% -14vh,rgb(255 214 160/.34) 0,rgb(255 196 150/.13) 45%,rgb(255 190 150/0) 82%),radial-gradient(140% 120% at 50% 15%,rgb(6 12 20/0) 50%,rgb(6 12 20/.42) 100%);
+  --veil:radial-gradient(80% 80% at 50% 10%,rgb(58 72 86/.5),rgb(9 16 24/.8));--sheet:#F7ECD8;--sheet-wash:#EBDBBC;--sheet-rule:#CDB78F;--sheet-soft:#5C4B39;--edge1:#D9C6A2;--edge2:#BFA97F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.6 var(--ui);overflow-x:clip;transition:background-color .5s,color .4s}
+/* Bulb light from above, then a little paper grain over everything */
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .62' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .24 0 0 0 0 .12 0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23p)'/%3E%3C/svg%3E");
+  --fibre:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.03 .038' numOctaves='4' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .31 0 0 0 0 .15 0 0 0 .2 -.08'/%3E%3C/filter%3E%3Crect width='520' height='520' filter='url(%23f)'/%3E%3C/svg%3E")}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--grain),var(--lamp);background-size:260px,auto}
+:root[data-theme=dark] body::before{background:var(--lamp)}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--head);font-weight:400;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:3px}
+.wrap{max-width:1400px;margin-inline:auto;padding-inline:var(--gut)}
+.small{font-size:14px;line-height:1.45;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <!-- Uneven scissor edges and a little paper tooth -->
+  <filter id="cut" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".021" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="s"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".95" numOctaves="2" seed="3"/>
+    <feColorMatrix values="0 0 0 0 .13  0 0 0 0 .19  0 0 0 0 .2  0 0 0 .5 -.2"/>
+    <feComposite in2="s" operator="in" result="g"/>
+    <feMerge><feMergeNode in="s"/><feMergeNode in="g"/></feMerge>
+  </filter>
+</defs></svg>
+
+<style>
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 34px;padding-top:20px}
+.mark{font:500 34px/1 var(--head);letter-spacing:-.025em;text-decoration:none;color:inherit}
+.topics{display:flex;flex-wrap:wrap;gap:0 4px;margin-left:-2px}
+.topics button,.theme{font-weight:500;font-size:15px;color:var(--soft);min-height:44px;padding:0 12px;border-radius:7px;transition:background-color .18s,color .18s}
+.topics button:hover,.theme:hover{color:var(--ink)}
+.topics button[aria-pressed=true]{color:var(--ink);background:var(--sel)}
+.theme{margin-left:auto;margin-right:-12px}
+.hello{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 30px;padding-block:clamp(26px,3.4vw,46px) clamp(20px,2.2vw,30px)}
+.hello h1{font-size:clamp(28px,3vw,42px);line-height:1.12;letter-spacing:-.028em}
+.weeks{display:flex;align-items:center;margin-right:-10px}
+.weeks button{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;transition:background-color .18s}.weeks button:hover{background:var(--sel)}.weeks button:disabled{opacity:.28;cursor:default;background:none}
+.weeks svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.weeks a{font-weight:600;font-size:15px;color:inherit;text-decoration:none;padding:10px 6px;min-width:178px;text-align:center}.weeks a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:700px){.weeks{width:calc(100% + 24px);margin-inline:-12px;justify-content:space-between}header .topics{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;margin-inline:-12px;width:calc(100% + 24px)}header .wrap{padding-top:12px}}
+</style>
+<header><div class="wrap">
+  <a class="mark" href="#this-week">goodline</a>
+  <div class="topics" role="group" aria-label="Filter by topic" id="topics"></div>
+  <button class="theme" type="button" id="theme">Lamp light</button>
+</div></header>
+<div class="wrap hello"><h1 id="hello">Good news</h1><nav class="weeks" aria-label="Weeks"><button type="button" id="older" aria-label="Previous week"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><a href="#past" id="when" aria-live="polite"></a><button type="button" id="newer" aria-label="Next week"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></nav></div>
+
+<style>
+/* One card, one size: same width, same picture, same height in every row */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:clamp(34px,3.4vw,50px) var(--gap)}
+.card{position:relative;display:flex;flex-direction:column}
+.plate{flex:none;display:block;width:100%;aspect-ratio:3/2;overflow:hidden;filter:var(--dim);background:#e6d6b8;clip-path:polygon(.2% .5%,99.8% .1%,99.6% 99.6%,.1% 99.3%)}
+.plate svg{display:block;width:100%;height:100%;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.card:hover .plate svg{transform:scale(1.018)}
+.card h2{font-size:clamp(20px,1.62vw,23px);line-height:1.22;letter-spacing:-.02em;margin-top:5px}
+.card h2 button{text-decoration:underline transparent 1px;text-underline-offset:5px;transition:text-decoration-color .2s}
+.card h2 button::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h2 button{text-decoration-color:currentColor}
+.card h2 button:focus-visible{outline:0}.card:has(:focus-visible){outline:2px solid var(--ink);outline-offset:6px;border-radius:2px}
+.card .sum{font-size:16px;line-height:1.5;margin-top:9px}.card .sum b{font-weight:700}
+.card .small{margin-top:14px}
+.slot{display:flex;align-items:flex-end;width:100%;height:100%;padding:12px 14px;font-size:14px;font-weight:600;color:#F6F5EE}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{gap:28px 14px}.card h2{font-size:18px;line-height:1.22;margin-top:4px}.card .small{margin-top:10px;font-size:13px}.card .sum{font-size:14.5px;line-height:1.45;margin-top:7px}.slot{padding:9px 11px;font-size:13px}}
+</style>
+<main class="wrap"><div class="grid" id="grid"></div></main>
+
+<style>
+.done{margin-top:clamp(60px,7vw,100px);padding-block:clamp(40px,5vw,64px) 56px;border-top:1px solid var(--rule)}
+.done .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px var(--gap)}
+.done h2{font-size:clamp(27px,2.75vw,40px);line-height:1.12;letter-spacing:-.028em}
+.done h2+p{margin-top:10px;color:var(--soft)}.done .small{margin-top:14px}
+@media(max-width:700px){.done .wrap{grid-template-columns:1fr}}
+</style>
+<style>
+.past{margin-top:clamp(60px,7vw,100px);scroll-margin-top:20px}
+.past h2{font-size:clamp(27px,2.75vw,40px);line-height:1.12;letter-spacing:-.028em}
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px var(--gap);margin-top:clamp(20px,2.4vw,32px)}
+.shelf a{display:flex;flex-direction:column;color:inherit;text-decoration:none;padding:20px 22px 22px;background:var(--sel);clip-path:polygon(.2% .5%,99.8% .1%,99.6% 99.6%,.1% 99.3%);min-height:210px;transition:background-color .2s}
+.shelf b{font-weight:700;font-size:15px}.shelf span{font:400 21px/1.24 var(--head);letter-spacing:-.018em;margin-top:10px;text-wrap:balance}
+.shelf .small{margin-top:auto;padding-top:16px}.shelf a:hover span{text-decoration:underline 1px;text-underline-offset:5px}
+.shelf a:focus-visible{outline-offset:-5px}
+.shelf a[aria-current]{background:var(--ink);color:var(--page)}.shelf a[aria-current] .small{color:inherit}
+@media(max-width:940px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.past+.done{margin-top:56px}}
+@media(max-width:560px){.shelf{gap:14px}.shelf a{padding:16px 16px 18px;min-height:190px}.shelf span{font-size:18px}}
+</style>
+<section class="wrap past" id="past"><h2>More good news</h2><div class="shelf" id="shelf"></div></section>
+<footer class="done"><div class="wrap">
+  <div><h2>That’s everything for now.</h2><p>New stories every Monday and Thursday.</p></div>
+  <div><p>We pick progress that helps people: better health, new science and easier lives. Every story links to the original report.</p><p class="small">Claude, an AI, writes the summaries from the linked reports. If something matters to you, read the original.</p></div>
+</div></footer>
+
+<style>
+/* Phones: everything you tap often sits in one floating bar within thumb reach */
+.dock,.sheetw{display:none}
+@media(max-width:700px){
+  header .topics,.weeks{display:none}
+  .hello{padding-block:18px 18px}.done{padding-bottom:132px}
+  .dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:12px;right:12px;bottom:12px;z-index:10;max-width:440px;margin-inline:auto;padding:6px;border-radius:22px;background:var(--bar);
+    box-shadow:0 0 0 1px var(--barline),0 2px 5px rgb(50 28 8/.14),0 16px 34px -10px rgb(50 28 8/.42)}
+  .dock button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:54px;font-size:12px;line-height:1;font-weight:600;letter-spacing:-.015em;color:var(--soft);white-space:nowrap;border-radius:16px;transition:color .2s,transform .12s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+  .dock button:active{transform:scale(.95)}
+  .dock button[aria-pressed=true]{color:var(--ink)}
+  .dock svg,.sheetw svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .dock button[aria-pressed=true] svg{fill:var(--tint)}
+  .dock i{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 12px)/5);border-radius:16px;background:var(--sel);transition:transform .34s cubic-bezier(.22,1,.36,1)}
+  :root[data-theme=dark] .dock i{background:#3A4E5E}
+  .dock .old::after{content:"";position:absolute;top:8px;left:calc(50% + 11px);width:8px;height:8px;border-radius:50%;background:var(--dot);box-shadow:0 0 0 2px var(--bar)}
+  .sheetw:popover-open{display:block}
+  .sheetw{position:fixed;inset:auto 12px 12px;width:auto;max-width:440px;margin-inline:auto;max-height:min(70dvh,560px);overflow-y:auto;overscroll-behavior:contain;padding:20px 12px 12px;border:0;border-radius:22px;background:var(--bar);color:var(--ink);box-shadow:0 0 0 1px var(--barline),0 26px 60px -12px rgb(30 16 4/.6);animation:rise .3s cubic-bezier(.22,1,.36,1)}
+  .sheetw::backdrop{background:rgb(20 16 14/.42);animation:fade .2s}
+  @keyframes rise{from{transform:translateY(28px);opacity:0}}
+  .sheetw h2{font-size:26px;letter-spacing:-.02em;padding:0 10px 10px}
+  .sheetw a{display:grid;grid-template-columns:minmax(0,1fr) 22px;align-items:center;gap:2px 12px;padding:12px 10px;border-radius:14px;color:inherit;text-decoration:none}
+  .sheetw a b{font-weight:700;font-size:16px}.sheetw a span{grid-column:1;font-size:14.5px;line-height:1.4;color:var(--soft)}
+  .sheetw a svg{grid-column:2;grid-row:1/3;display:none}.sheetw a[aria-current]{background:var(--sel)}.sheetw a[aria-current] svg{display:block}
+}
+@media(min-width:701px){.sheetw{display:none!important}}
+</style>
+<nav class="dock" id="dock" aria-label="Topics and weeks"><i aria-hidden="true" id="pill"></i>
+<button type="button" data-t="All"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.500A1.500 1.500 0 015.500 4h5v7H4zM13.500 4h5A1.500 1.500 0 0120 5.500V8h-6.500zM13.500 11H20v7.500a1.500 1.500 0 01-1.500 1.500h-5zM4 14h6.500v6h-5A1.500 1.500 0 014 18.500z"/></svg><span>All</span></button>
+<button type="button" data-t="Health"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6.500 16 3.500 12.800 3.500 9.200A4.600 4.600 0 0112 6.700a4.600 4.600 0 018.500 2.500C20.500 12.800 17.500 16 12 20z"/></svg><span>Health</span></button>
+<button type="button" data-t="Science"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 3.500h5M10.500 3.500V9.500L5 18.200A1.600 1.600 0 006.400 20.500h11.200A1.600 1.600 0 0019 18.200L13.500 9.500v-6M7.800 14.500h8.400"/></svg><span>Science</span></button>
+<button type="button" data-t="Easier lives"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.200L12 4l8 7.200V18.500A1.500 1.500 0 0118.500 20h-13A1.500 1.500 0 014 18.500zM9.500 20v-5.500h5V20"/></svg><span>Easier lives</span></button>
+<button type="button" id="dock-weeks" popovertarget="sheetw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.500 5.500h13A1.500 1.500 0 0120 7v11.500a1.500 1.500 0 01-1.500 1.500h-13A1.500 1.500 0 014 18.500V7a1.500 1.500 0 011.500-1.500zM4 10h16M8.500 3.500v4M15.500 3.500v4"/></svg><span>Weeks</span></button></nav>
+<div class="sheetw" id="sheetw" popover aria-label="Choose a week"><h2>Choose a week</h2><div id="weeklist"></div></div>
+<style>
+/* Popup: opens out of the card that was clicked */
+dialog{border:0;padding:0;margin:auto;width:min(1060px,calc(100vw - 40px));max-width:none;height:min(780px,calc(100dvh - 40px));max-height:none;--page:var(--sheet);--ink:var(--sheet-ink);--soft:var(--sheet-soft);--rule:var(--sheet-rule);--sel:var(--sheet-wash);background:var(--page);color:var(--ink);color-scheme:light;border-radius:3px;overflow:hidden;
+  box-shadow:2px 3px 0 -1px var(--edge1),3px 4px 1px -1px rgb(80 50 20/.35),5px 7px 0 -2px var(--edge2),6px 8px 2px -2px rgb(80 50 20/.4),0 2px 6px rgb(60 34 10/.25),0 46px 90px -24px rgb(48 24 4/.62)}
+/* Tooth, fibres, light falling across the sheet and the fold down the middle */
+dialog::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;mix-blend-mode:multiply;
+  background:linear-gradient(90deg,rgb(110 66 22/0) calc(41% - 46px),rgb(110 66 22/.2) calc(41% - 2px),rgb(70 38 10/.34) 41%,rgb(110 66 22/.17) calc(41% + 3px),rgb(110 66 22/0) calc(41% + 58px)),radial-gradient(120% 110% at 42% -6%,rgb(255 255 255/0) 40%,rgb(190 130 60/.15) 100%),var(--grain),var(--fibre);background-size:auto,auto,260px,520px}
+dialog::backdrop{background:var(--veil);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);transition:opacity .16s}
+dialog[open]::backdrop{animation:fade .28s}dialog.out::backdrop{opacity:0}@keyframes fade{from{opacity:0}}
+.pop{display:grid;grid-template-columns:minmax(0,41fr) minmax(0,59fr);height:100%}
+.face{display:flex;flex-direction:column;color:#FBF1DE;transition:background-color .3s}
+.face .pic{flex:none;aspect-ratio:4/3;overflow:hidden;filter:var(--dim)}.face .pic svg{display:block;width:100%;height:100%}
+.fact{margin-top:auto;padding:28px 34px 36px}
+.fact b{display:block;font:400 clamp(54px,6.6vw,92px)/.95 var(--head);letter-spacing:-.045em}
+.fact.long b{font-size:clamp(46px,5vw,68px)}
+.fact span{display:block;font-size:18px;line-height:1.42;font-weight:500;margin-top:14px;max-width:24em}
+.read{display:flex;flex-direction:column;min-height:0}
+.scroll{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:40px 48px 34px}
+.scroll h2{font-size:clamp(29px,3vw,39px);line-height:1.1;letter-spacing:-.026em;margin:8px 40px 0 0}
+.scroll h3{font:500 21px/1.3 var(--head);letter-spacing:-.01em;margin-top:28px}
+.scroll h3+p,.scroll p+p.x{margin-top:6px}.scroll p.x{font:400 18.5px/1.62 var(--head);max-width:60ch;hyphens:auto}
+.scroll .note{font:500 15.5px/1.45 var(--ui);color:var(--soft);margin-top:12px}
+.why{background:var(--sel);border-radius:2px;padding:20px 24px 22px;margin-top:24px}
+.why h3{margin:0}.why p{font:400 22px/1.42 var(--head);margin-top:6px!important}
+.act{flex:none;display:flex;align-items:center;gap:10px;padding:14px 48px;border-top:1px solid var(--rule)}
+.act a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border-radius:4px;background:var(--ink);color:var(--page);font-weight:600;font-size:15.5px;line-height:1.3;text-decoration:none;transition:opacity .16s,transform .12s}
+.act a:hover{opacity:.88}.act a:active{transform:scale(.98)}.act svg,.x-btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.x-btn{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;flex:none;transition:background-color .16s}.x-btn:hover{background:var(--sel)}.x-btn:disabled{opacity:.3;cursor:default;background:none}
+.act em{font-style:normal}.act .prev{margin-left:auto}
+.shut{position:absolute;top:14px;right:14px;z-index:3}
+@media(max-width:760px){
+  .shut{top:auto;bottom:13px;right:10px}.act .x-btn{width:42px}.act em{display:none}
+  dialog{width:calc(100vw - 20px);height:calc(100dvh - 24px);border-radius:3px}dialog::after{background:radial-gradient(130% 100% at 50% -6%,rgb(255 255 255/0) 45%,rgb(176 118 48/.18) 100%),var(--grain),var(--fibre);background-size:auto,260px,520px}
+  .pop{display:block;overflow-y:auto;overscroll-behavior:contain;padding-bottom:76px}.face .pic{aspect-ratio:16/9}.fact{padding:22px 22px 26px}.fact b,.fact.long b{font-size:clamp(48px,14vw,76px)}.fact span{font-size:17px}
+  .read{display:block}.scroll{overflow:visible;padding:26px 22px 28px}.scroll h2{margin-right:0}.why{margin-inline:-6px;padding:18px 18px 20px}.why p{font-size:19px}
+  .act{position:absolute;left:0;right:0;bottom:0;background:var(--page);padding:12px 58px 12px 14px;gap:2px}.act a{padding:8px 14px;font-size:14.5px;white-space:nowrap}
+}
+</style>
+<dialog id="reader" aria-labelledby="r-h"><button class="x-btn shut" type="button" id="r-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<article class="pop" id="pop"><div class="face" id="face"><div class="pic" id="r-art"></div><p class="fact" id="r-fact"></p></div>
+<div class="read"><div class="scroll" id="r-body" tabindex="0"></div>
+<div class="act"><a id="r-link" target="_blank" rel="noopener"><span id="r-src"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L17 7M9 7h8v8"/></svg></a>
+<button class="x-btn prev" type="button" id="r-prev" aria-label="Previous story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="x-btn" type="button" id="r-next" aria-label="Next story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div></article></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),root=document.documentElement;
+/* ---------- Pictures: flat shapes from one small box of paper colors ---------- */
+const C={chalk:'#F3EFE4',mist:'#CFDDDD',sky:'#B4CBD2',stone:'#86A5B1',teal:'#3C6A70',deep:'#24474F',sage:'#B3C2A2',moss:'#71896A',pine:'#46604D',straw:'#E5C983',ochre:'#D3A44E',blush:'#E9C9BB',clay:'#CC8D76',plum:'#6D5970',night:'#33465C',bark:'#8A6A55'};
+const P=(d,f)=>`<path d="${d}" fill="${f}"/>`,O=(x,y,r,f,ry=r,t=0)=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${ry}" fill="${f}"${t?` transform="rotate(${t} ${x} ${y})"`:''}/>`,R=(x,y,w,h,f)=>P(`M${x} ${y}h${w}v${h}h${-w}z`,f);
+const leaf=(x,h,l,w,f,y=310)=>P(`M${x} ${y}C${x-w} ${y-h*.45} ${x+l*.2-w*.5} ${y-h*.75} ${x+l} ${y-h}C${x+l*.6+w} ${y-h*.6} ${x+w*1.5} ${y-h*.4} ${x+w} ${y}Z`,f);
+const fish=(x,y,s,f,d=1)=>`<g transform="translate(${x} ${y}) scale(${s*d} ${s})">${P('M-26 0C-14 -13 10 -14 28 0C10 14 -14 13 -26 0L-42 -11C-38 -3 -38 3 -42 11Z',f)}${O(17,-3,1.8,C.deep)}</g>`;
+const tree=(x,y,r,f)=>R(x-r*.09,y,r*.18,r*1.25,C.bark)+O(x,y-r*.1,r*.86,f,r);
+const house=(x,y,w,h,f,roof)=>R(x,y,w,h,f)+P(`M${x-4} ${y+1}L${x+w/2} ${y-w*.42}L${x+w+4} ${y+1}Z`,roof);
+const A={
+sea:R(-9,-9,420,320,C.sky)+P('M-9 -9H409V44C330 62 260 30 180 48C110 62 50 40 -9 56Z',C.mist)+P('M-9 224C70 190 150 214 220 206C290 196 350 176 409 196V310H-9Z',C.stone)+P('M-9 268C80 244 190 262 270 254C330 248 370 256 409 246V310H-9Z',C.straw)
+ +leaf(38,168,18,11,C.moss)+leaf(66,226,-20,13,C.teal)+leaf(92,140,22,12,C.sage)+leaf(112,196,30,13,C.deep)+leaf(144,110,-12,11,C.teal)+leaf(262,96,-14,11,C.moss)+leaf(290,150,18,12,C.teal)+leaf(312,214,-26,14,C.pine)+leaf(338,176,24,12,C.sage)+leaf(362,236,-8,13,C.deep)+leaf(384,130,14,11,C.moss)+leaf(12,120,-10,12,C.pine)
+ +fish(212,118,1.15,C.chalk)+fish(262,154,.8,C.clay)+fish(176,160,.72,C.chalk)+fish(236,190,.6,C.ochre)+fish(160,92,.5,C.clay),
+train:R(-9,-9,420,320,C.blush)+P('M-9 176L70 84L112 128L176 40L252 142L300 92L409 190V310H-9Z',C.plum)+P('M176 40L206 80L186 92L172 82L156 68Z',C.chalk)+P('M-9 206C80 158 150 200 230 178C300 160 350 176 409 160V310H-9Z',C.stone)+P('M-9 236C120 222 260 238 409 222V310H-9Z',C.deep)
+ +P('M52 206H300C326 206 342 220 348 234H52Z',C.chalk)+[66,94,122,162,190,218,258,286].map(x=>R(x,212,18,11,C.ochre)).join('')+R(148,206,3,28,C.stone)+R(244,206,3,28,C.stone)+R(-9,234,420,4,C.night),
+chair:R(-9,-9,420,320,C.sage)+R(-9,226,420,90,C.straw)+P('M40 30H140L172 190H72Z','#CBD6BB')+P('M92 30H97L129 190H124Z',C.sage)+P('M170 262L330 250L372 276L190 288Z',C.ochre)
+ +P('M206 62C236 54 266 54 292 60L286 156H214Z',C.clay)+P('M224 80C244 75 262 75 277 79L274 104H226Z',C.sage)+P('M224 116H274L273 138H227Z',C.sage)+P('M204 156H296L306 178H194Z','#B87660')+P('M196 178H208L202 272H192ZM292 178H304L310 272H300ZM222 178H231L229 250H221ZM270 178H279L281 250H273Z',C.clay),
+eye:R(-9,-9,420,320,C.blush)+P('M-9 196C110 184 270 204 409 188V310H-9Z',C.chalk)+P('M70 226C150 208 270 212 350 232C300 252 130 254 70 226Z',C.blush)
+ +P('M68 134L44 96L52 90L84 130ZM332 134L356 96L348 90L316 130Z',C.deep)+O(134,166,62,C.deep,56)+O(266,166,62,C.deep,56)+O(134,166,50,C.sky,45)+O(266,166,50,C.sky,45)+P('M188 150C194 138 206 138 212 150L210 160C204 150 196 150 190 160Z',C.deep)
+ +P('M106 190L140 126H156L120 200ZM238 190L272 126H288L252 200Z',C.mist),
+town:R(-9,-9,420,320,C.night)+P('M-9 150C90 96 170 142 250 116C320 94 370 112 409 100V310H-9Z','#4A6075')+O(318,58,20,C.chalk)+house(24,176,70,120,C.plum,C.deep)+house(100,152,62,150,C.stone,C.plum)+house(168,186,78,120,C.clay,C.deep)+house(252,160,58,140,C.teal,C.plum)+house(316,184,72,120,C.bark,C.deep)
+ +[[40,196],[66,196],[40,226],[116,174],[138,174],[116,206],[138,238],[184,208],[218,208],[184,240],[266,182],[288,214],[266,246],[332,206],[360,206],[360,238]].map(q=>R(...q,13,17,C.straw)).join('')+R(-9,284,420,30,C.deep),
+otter:R(-9,-9,420,320,C.stone)+P('M-9 -9H409V70C300 96 200 50 100 74C60 84 20 78 -9 70Z',C.sage)+P('M-9 112C90 96 200 128 409 104V150C250 160 120 140 -9 158Z',C.sky)+P('M84 178C130 136 250 132 306 168C346 172 374 160 392 146C390 184 350 206 306 204C240 228 130 226 84 178Z',C.bark)
+ +O(104,154,37,C.bark,33)+O(82,127,8,C.bark)+O(125,125,8,C.bark)+O(100,163,21,C.chalk,15)+O(100,154,6,C.deep,4)+O(88,144,3,C.deep)+O(115,143,3,C.deep)+P('M150 164C190 150 250 152 282 170C250 188 190 192 152 184Z','#B8977D')+O(184,160,9,C.bark,17,30)+O(212,158,9,C.bark,17,-26)+O(199,146,15,C.straw,11)
+ +P('M-9 206C70 188 130 216 210 208C290 200 340 214 409 198V310H-9Z',C.teal)+P('M-9 256C90 240 210 270 409 246V310H-9Z',C.deep),
+bus:R(-9,-9,420,320,C.mist)+P('M-9 150C80 90 180 110 250 132C310 150 360 120 409 110V310H-9Z',C.sage)+P('M-9 206C110 150 230 196 409 170V310H-9Z',C.moss)+P('M150 310C170 262 300 250 296 218C292 194 220 194 200 176C216 188 330 186 338 220C346 262 260 270 262 310Z',C.chalk)+tree(54,166,28,C.pine)+tree(92,180,20,C.teal)+tree(366,150,22,C.pine)
+ +P('M196 196C196 190 200 187 206 187H284C290 187 294 191 294 197V238H196Z',C.ochre)+[203,221,239,257].map(x=>R(x,196,14,14,C.deep)).join('')+R(275,196,13,34,C.mist)+O(214,239,9,C.deep)+O(276,239,9,C.deep),
+bowl:R(-9,-9,420,320,C.sky)+P('M-9 176H409V310H-9Z',C.chalk)+P('M-9 176L110 176L60 310H-9Z',C.blush)+P('M120 142H280C280 206 248 232 200 232C152 232 120 206 120 142Z',C.teal)+O(200,142,80,C.deep,18)+O(200,144,68,C.straw,13)+O(176,141,8,C.clay)+O(200,146,8,C.plum)+O(226,141,8,C.clay)+O(322,216,30,C.ochre)+P('M322 186C326 172 340 168 350 172C346 184 334 190 322 186Z',C.moss)+O(84,232,24,C.clay)+P('M82 208L90 194',C.pine),
+orchard:R(-9,-9,420,320,C.chalk)+P('M-9 130C120 80 260 104 409 78V310H-9Z',C.straw)+P('M-9 190C120 150 260 170 409 140V310H-9Z',C.sage)+P('M-9 262C120 226 260 240 409 210V310H-9Z',C.moss)+[[50,122],[112,108],[172,102],[232,102],[292,98],[352,88]].map(q=>tree(...q,17,C.moss)).join('')+[[40,180],[128,162],[214,158],[300,150],[384,134]].map(q=>tree(...q,28,C.pine)).join('')+[[86,232],[226,216],[358,196]].map(q=>tree(...q,46,C.deep)+O(q[0]-16,q[1]-8,6,C.clay)+O(q[0]+14,q[1]-22,6,C.clay)+O(q[0]+8,q[1]+14,6,C.clay)).join(''),
+stork:R(-9,-9,420,320,C.mist)+O(84,86,30,C.straw)+P('M-9 236C90 206 180 226 270 212C330 202 370 210 409 200V310H-9Z',C.sage)+P('M-9 270C110 246 260 266 409 246V310H-9Z',C.moss)+R(212,206,14,110,C.bark)+P('M150 184C190 176 250 176 290 184C282 208 252 216 220 216C188 216 158 208 150 184Z',C.bark)
+ +P('M188 186L190 150H193L194 186ZM206 186L205 150H208L210 186Z',C.clay)+P('M158 138C164 112 200 106 224 122C226 140 208 156 188 156C172 156 160 150 158 138Z',C.chalk)+P('M224 122C236 112 236 90 232 74C240 66 252 70 252 80C250 106 244 128 218 140Z',C.chalk)+P('M250 74L292 88L250 85Z',C.clay)+O(243,77,2.2,C.deep)+P('M156 134C146 142 138 150 130 162C152 160 176 156 194 142Z',C.deep)
+ +P('M262 186C258 168 270 158 284 162C292 150 300 152 303 160L318 164L303 168C302 178 296 184 288 188Z',C.chalk)
+};
+/* Your illustrations: add a file here and every story with that key uses it, e.g. lungs:'art/lungs.webp'. 4:3, subject near the centre. */
+let FILES={};
+const TINT={cells:'var(--clay)',baby:'#33465C',lungs:'#3C6A70',pill:'#6D5970',debt:'#46604D',vaccine:'#33465C',elders:'var(--clay)',clinic:'#46604D',air:'#24474F',tools:'#6D5970',school:'var(--clay)',lab:'#24474F',sun:'#B0803A',mosquito:'var(--clay)',journey:'#33465C',heart:'#6D5970'};
+const art=k=>FILES[k]?`<img src="${FILES[k]}" alt="" style="width:100%;height:100%;object-fit:cover;display:block">`:!A[k]?`<div class="slot" style="background:${TINT[k]||'#3C6A70'}"></div>`:`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g filter="url(#cut)">${A[k]}</g></svg>`;
+
+/* ---------- Stories: written for Goodline from the linked reports ----------
+   n/l big number and its label, k+y the reason shown on the card, w why it matters, x what happened, g who it helps, f where it could lead (our view), i the limit, kept as an editor's note and not shown */
+/* Stories live in updates/, one file per update. Newest first in updates/index.json */
+const clean=v=>typeof v==='string'?v.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])):Array.isArray(v)?v.map(clean):v;
+const PANEL=['var(--clay)','#33465C','#46604D','#6D5970','#3C6A70','#24474F'];
+const story=(x,i)=>{x=Object.fromEntries(Object.entries(x).map(([k,v])=>[k,clean(v)]));return{a:x.art,t:x.topic,d:x.month,yr:x.year,p:PANEL[i%PANEL.length],h:x.headline,k:x.lead,y:x.reason,n:x.number,l:x.numberLabel,e:x.note,w:x.why,x:x.what,g:x.who,f:x.next,o:x.source,u:/^https:\/\//.test(x.url)?x.url:'#'}};
+const get=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(f);return r.json()});
+let WEEKS=[];
+const num=n=>['No','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve'][n]||n;
+let topic='All',list=[],at=0,week=0;
+const meta=s=>`${s.t}, ${s.d}`;
+function show(){
+  const w=WEEKS[week];list=w.s.filter(s=>topic==='All'||s.t===topic);
+  $('grid').innerHTML=list.map((s,i)=>`<article class="card"><div class="plate">${art(s.a)}</div><p class="small">${meta(s)}</p><h2><button type="button" data-i="${i}">${s.h}</button></h2><p class="sum"><b>${s.k}</b> ${s.y}</p></article>`).join('');
+  $('hello').textContent={All:num(w.s.length)+(week?' ways life got better':' ways life just got better'),Health:'Healthier lives',Science:'Science that helps people','Easier lives':'Hardship, made lighter'}[topic];
+  $('when').textContent=w.when;$('older').disabled=week===WEEKS.length-1;$('newer').disabled=week===0;
+  $('shelf').innerHTML=WEEKS.map((x,i)=>i===week?'':`<a href="#${x.id}"${i===week?' aria-current="page"':''}><b>${x.when}</b><span>${x.s[0].h}</span><p class="small">${x.s.length} stories</p></a>`).join('');
+  document.querySelectorAll('#topics button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===topic)));
+  document.querySelectorAll('#dock [data-t]').forEach((b,i)=>{const on=b.dataset.t===topic;b.setAttribute('aria-pressed',String(on));if(on)$('pill').style.transform=`translateX(${i*100}%)`});
+  $('dock-weeks').className=week?'old':'';$('dock-weeks').setAttribute('aria-label','Weeks, showing '+w.when);
+  $('weeklist').innerHTML=WEEKS.map((x,i)=>`<a href="#${x.id}"${i===week?' aria-current="page"':''}><b>${x.when}</b><span>${x.s[0].h}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></a>`).join('');
+}
+$('dock').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){topic=b.dataset.t;show();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})}});
+$('weeklist').addEventListener('click',e=>{if(e.target.closest('a'))$('sheetw').hidePopover()});
+/* Each week has its own address, so Back works and a week can be shared */
+function route(){const h=location.hash.slice(1);if(h==='past')return;const i=Math.max(0,WEEKS.findIndex(w=>w.id===h)),moved=i!==week;week=i;show();if(moved){scrollTo({top:0,behavior:'instant'});if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('grid').animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'})}}
+addEventListener('hashchange',route);
+$('older').addEventListener('click',()=>{location.hash=WEEKS[week+1].id});
+$('newer').addEventListener('click',()=>{location.hash=WEEKS[week-1].id});
+$('when').addEventListener('click',e=>{e.preventDefault();$('past').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})});
+$('topics').innerHTML=['All','Health','Science','Easier lives'].map(t=>`<button type="button">${t}</button>`).join('');
+$('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(b){topic=b.textContent;show()}});
+/* The newest 12 updates are shown. One broken file never takes the page down */
+(async()=>{try{
+  const ids=(await get('updates/index.json')).slice(0,12);
+  const [pics,...files]=await Promise.all([get('illustrations/index.json').catch(()=>({})),...ids.map(id=>get('updates/'+id+'.json').catch(()=>null))]);
+  FILES=pics;WEEKS=ids.map((id,i)=>files[i]&&{id,when:clean(files[i].when),s:files[i].stories.map(story)}).filter(w=>w&&w.s.length);
+  if(!WEEKS.length)throw Error('no updates');week=-1;route();
+}catch{$('hello').textContent='The stories didn’t load';$('grid').innerHTML='<p class="sum">Check your connection, then refresh the page.</p>'}})();
+
+/* ---------- Popup ---------- */
+const dlg=$('reader'),still=matchMedia('(prefers-reduced-motion:reduce)');let from=null;
+function fill(i){at=i;const s=list[i];
+  $('face').style.background=s.p;$('r-art').innerHTML=art(s.a);
+  $('r-fact').className='fact'+(s.n.length>5?' long':'');$('r-fact').innerHTML=`<b>${s.n}</b><span>${s.l}</span>`;
+  $('r-body').innerHTML=`<p class="small">${s.t}, ${s.d} ${s.yr}</p><h2 id="r-h">${s.h}</h2>${s.e?`<p class="note">${s.e}</p>`:''}
+    <div class="why"><h3>Why this is good for people</h3><p>${s.w}</p></div>
+    <h3>What happened</h3>${s.x.map(p=>`<p class="x">${p}</p>`).join('')}
+    <h3>Who it helps</h3><p class="x">${s.g}</p>
+    <h3>What it could lead to</h3><p class="x">${s.f}</p>`;
+  $('r-link').href=s.u;$('r-src').innerHTML='Read the original<em> at '+s.o+'</em>';$('r-link').setAttribute('aria-label','Read the original at '+s.o);
+  $('r-prev').disabled=i===0;$('r-next').disabled=i===list.length-1;
+  $('r-body').scrollTop=0;$('pop').scrollTop=0}
+/* Grow out of the clicked card, shrink back into it */
+function zoom(back){
+  if(still.matches||!from?.isConnected)return null;
+  const a=from.getBoundingClientRect(),b=dlg.getBoundingClientRect(),k=Math.max(.3,Math.min(.9,a.width/b.width));
+  const small={transform:`translate(${a.left+a.width/2-b.left-b.width/2}px,${a.top+a.height/2-b.top-b.height/2}px) scale(${k}) rotate(-2.4deg)`,opacity:0},full={transform:'none',opacity:1};
+  return dlg.animate(back?[full,small]:[small,{opacity:1,offset:.45},full],{duration:back?190:400,easing:back?'ease-in':'cubic-bezier(.2,.9,.25,1)'});
+}
+function shut(){if(dlg.classList.contains('out'))return;from=$('grid').querySelector(`[data-i="${at}"]`)?.closest('.card');dlg.classList.add('out');const z=zoom(true),end=()=>{dlg.close();dlg.classList.remove('out')};z?z.finished.then(end,end):end()}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){from=b.closest('.card');fill(+b.dataset.i);dlg.showModal();root.style.overflow='hidden';zoom()}});
+const step=n=>{if(list[at+n]){fill(at+n);if(!still.matches)$('r-body').animate([{opacity:0,transformOrigin:'0 50%',transform:`perspective(1500px) rotateY(${n*-16}deg)`},{opacity:1,transformOrigin:'0 50%',transform:'none'}],{duration:380,easing:'cubic-bezier(.22,1,.36,1)'})}};
+$('r-prev').addEventListener('click',()=>step(-1));$('r-next').addEventListener('click',()=>step(1));$('r-close').addEventListener('click',shut);
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+dlg.addEventListener('cancel',e=>{e.preventDefault();shut()});
+dlg.addEventListener('click',e=>{if(e.target===dlg)shut()});
+dlg.addEventListener('close',()=>{root.style.overflow='';$('grid').querySelector(`[data-i="${at}"]`)?.focus({preventScroll:true})});
+
+/* ---------- Theme ---------- */
+const name=()=>{$('theme').textContent=root.dataset.theme==='dark'?'Daylight':'Lamp light'};
+let kept=null;try{kept=localStorage.getItem('goodline-theme')}catch{}
+root.dataset.theme=kept||root.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');name();
+$('theme').addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('goodline-theme',root.dataset.theme)}catch{}name()});
+const seen=new MutationObserver(name);seen.observe(root,{attributes:true,attributeFilter:['data-theme']});
+}
+</script>
+</body>
+</html>

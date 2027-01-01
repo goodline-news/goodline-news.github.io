@@ -1,0 +1,71 @@
+{
+ "when": "7 to 13 December",
+ "stories": [
+  {
+   "topic": "Easier lives",
+   "art": "baby",
+   "month": "December",
+   "year": 2026,
+   "headline": "Every baby born at San Francisco’s public hospital goes home with 400 nappies",
+   "lead": "400 free nappies",
+   "reason": "take one worry off new parents’ minds.",
+   "number": "400",
+   "numberLabel": "free nappies for every baby born at San Francisco General",
+   "note": "",
+   "why": "Nappies are expensive, and food assistance doesn’t pay for them. This covers the first weeks, when money and sleep are shortest.",
+   "what": [
+    "San Francisco will give 400 nappies to every family with a baby born at the city’s public hospital.",
+    "It’s part of a wider plan to offer more midwife care."
+   ],
+   "who": "New parents on low incomes.",
+   "next": "Any hospital could do this. It costs little next to the stress it removes.",
+   "source": "Local News Matters",
+   "url": "https://localnewsmatters.org/2026/12/05/every-baby-born-at-sf-general-will-get-400-free-diapers-under-lurie-plan/",
+   "limits": "It covers one hospital."
+  },
+  {
+   "topic": "Science",
+   "art": "lab",
+   "month": "November",
+   "year": 2026,
+   "headline": "A blood test could soon tell “mystery” cancer patients what they have",
+   "lead": "One blood sample",
+   "reason": "could show doctors where a hidden cancer began.",
+   "number": "1 test",
+   "numberLabel": "could show where a hidden cancer started",
+   "note": "",
+   "why": "Some people are told they have cancer, but not which kind, so doctors have to guess at treatment. Knowing where it started means the right medicine sooner.",
+   "what": [
+    "Health services in England could soon offer a genetic blood test to people whose original tumour can’t be found.",
+    "The test reads genetic clues in the blood to work out where the cancer began."
+   ],
+   "who": "People with cancer that has spread from an unknown place.",
+   "next": "If it works well, it could spare patients weeks of scans and uncertainty.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+   "limits": "It isn’t available yet."
+  },
+  {
+   "topic": "Science",
+   "art": "sun",
+   "month": "November",
+   "year": 2026,
+   "headline": "Germany’s solar power has nearly tripled in ten years",
+   "lead": "Over 100 terawatt-hours",
+   "reason": "of clean power came from the sun in one year.",
+   "number": "3 times",
+   "numberLabel": "nearly as much solar power as Germany made ten years ago",
+   "note": "",
+   "why": "If a cloudy country can run so much on sunshine, many others can too. Every unit made this way is fuel nobody has to import or breathe in.",
+   "what": [
+    "German solar panels produced more than 100 terawatt-hours in 2026, according to the Fraunhofer research institute.",
+    "Solar is now the country’s second-largest source of power, after wind."
+   ],
+   "who": "Households with panels on the roof, and anyone exposed to fuel price shocks.",
+   "next": "More home-grown power could make energy bills less dependent on events abroad.",
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026/",
+   "limits": "Solar still needs storage or backup for dark winter weeks."
+  }
+ ]
+}

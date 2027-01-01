@@ -1,0 +1,181 @@
+{
+ "when": "Thursday 31 December",
+ "stories": [
+  {
+   "topic": "Health",
+   "art": "mosquito",
+   "month": "December",
+   "year": 2026,
+   "headline": "Bhutan has beaten malaria completely",
+   "lead": "From 40,000 cases to zero.",
+   "reason": "Nobody has caught malaria inside Bhutan since 2021.",
+   "number": "0",
+   "numberLabel": "cases of malaria caught inside Bhutan since November 2021",
+   "note": "",
+   "why": "Parents in Bhutan no longer have to fear that a child’s fever is malaria. A disease that made tens of thousands of people ill in a single year has stopped spreading there.",
+   "what": [
+    "The World Health Organization has certified Bhutan as malaria-free, the 48th country to get there. At the worst point, in 1994, the country counted about 40,000 cases.",
+    "It took patience more than new technology. Health workers offer free treatment as soon as someone tests positive, then check the homes around them within a day or two. Bhutan also works with India along their 699 km border, where foreign workers are screened as they cross."
+   ],
+   "who": "Families in Bhutan, especially near the southern border, where malaria is most likely to return.",
+   "next": "It shows that a small country can finish the job, even beside places where malaria still spreads. Its neighbours could use the same quick response.",
+   "source": "UN News",
+   "url": "https://news.un.org/en/story/2026/12/1169011",
+   "limits": "Imported cases can still arrive, so checking continues."
+  },
+  {
+   "topic": "Science",
+   "art": "heart",
+   "month": "November",
+   "year": 2026,
+   "headline": "One treatment cut bad cholesterol in half for a full year",
+   "lead": "One treatment, not a daily pill.",
+   "reason": "Bad cholesterol was still down by half a year later.",
+   "number": "52.5%",
+   "numberLabel": "less bad cholesterol a year after one treatment, at the highest dose",
+   "note": "This is an early trial.",
+   "why": "High cholesterol quietly damages the heart for decades, and many people struggle to take pills every day. A single treatment that lasts could protect them without the daily effort.",
+   "what": [
+    "Doctors at the Cleveland Clinic gave 15 people a single infusion that switches off one gene in the liver. All of them had a condition that medicines hadn’t controlled.",
+    "At the highest dose, harmful blood fats called triglycerides also fell by 47.8%. No serious side effects were linked to the treatment during the year."
+   ],
+   "who": "People whose cholesterol stays high even with medicine.",
+   "next": "If larger trials agree, preventing heart disease could one day take a single visit instead of a lifetime of pills.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
+   "limits": "15 patients, phase 1. Funded by the maker. 15 years of follow-up planned."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "orchard",
+   "month": "February",
+   "year": 2026,
+   "headline": "Croatia has cleared its last known minefield",
+   "lead": "Almost 107,000 mines removed.",
+   "reason": "People can walk, farm and build on that land again.",
+   "number": "107,000",
+   "numberLabel": "mines, almost, taken out of the ground across Croatia",
+   "note": "",
+   "why": "For 31 years after the war, a walk in the wrong field could kill. Parents in those areas can now let their children explore without that fear.",
+   "what": [
+    "Croatia’s interior minister declared the country free of landmines in February, after nearly 30 years of clearing.",
+    "The work cost about €1.2 billion. Mines killed 208 people, including 41 of the people who were removing them."
+   ],
+   "who": "Families, farmers and visitors in the parts of Croatia where the war was fought.",
+   "next": "The cleared land can be used for farms, homes and tourism. It also shows other countries with mines that the job can be finished.",
+   "source": "Croatian Radiotelevision",
+   "url": "https://glashrvatske.hrt.hr/en/domestic/croatia-declared-free-of-landmines-after-31-years-12593533",
+   "limits": "All known minefields."
+  },
+  {
+   "topic": "Health",
+   "art": "elders",
+   "month": "December",
+   "year": 2026,
+   "headline": "Life expectancy in the UK is the highest on record",
+   "lead": "83.3 years for women, 79.4 for men.",
+   "reason": "Both have passed their level from before the pandemic.",
+   "number": "83.3",
+   "numberLabel": "years is now the life expectancy for women in the UK, and 79.4 for men",
+   "note": "",
+   "why": "The pandemic cut lives short and pushed this number down. It has now recovered and gone further, which means more birthdays with parents and grandparents.",
+   "what": [
+    "The UK’s statistics office looked at deaths from 2023 to 2025. Compared with the years just before the pandemic, women gained 13 weeks and men gained 3.",
+    "People who reach 65 are doing better too. On average, women that age can expect 21.3 more years and men 18.9, both records. The office says it’s too early to know if the rise will last."
+   ],
+   "who": "Families across the UK, especially older people and those who love them.",
+   "next": "If the rise continues, more people will have extra years to work, travel, or help raise grandchildren.",
+   "source": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2023to2025",
+   "limits": "Period measure, not a forecast. Part of the rise may be mortality displacement. Records start in 1980."
+  },
+  {
+   "topic": "Health",
+   "art": "baby",
+   "month": "December",
+   "year": 2026,
+   "headline": "A €1,500 incubator is keeping premature babies warm in 37 countries",
+   "lead": "Over 5,000 babies helped",
+   "reason": "by a machine that can run on a car battery.",
+   "number": "€1,500",
+   "numberLabel": "for an incubator, where standard ones can cost €30,000 or more",
+   "note": "",
+   "why": "A baby born too early can’t keep itself warm. Where hospitals can’t afford a standard incubator or rely on it having steady power, this one gives those babies a real chance.",
+   "what": [
+    "The IncuNest was designed by a Spanish non-profit, Medical Open World. It controls heat and humidity, treats jaundice with light, and packs into a suitcase.",
+    "There are now 306 in use across 37 countries. More than 2,000 students at training centres in Spain help build them, and the plans are free for anyone to download."
+   ],
+   "who": "Premature babies in small and rural hospitals, and the staff who care for them.",
+   "next": "Because the design is open, a local workshop could build and repair its own. That matters in places where broken equipment often stays broken.",
+   "source": "Medical Open World",
+   "url": "https://medicalopenworld.org/en/proyecto-incunest/",
+   "limits": "Figures come from the makers. They count babies helped, not lives saved."
+  },
+  {
+   "topic": "Science",
+   "art": "lab",
+   "month": "December",
+   "year": 2026,
+   "headline": "New CT scanners need up to 90% less radiation",
+   "lead": "Up to 90% less radiation,",
+   "reason": "which matters most for children and people who need many scans.",
+   "number": "90%",
+   "numberLabel": "less radiation, at most, than patients get from an ordinary CT scan",
+   "note": "",
+   "why": "CT scans save lives, but each one adds a little radiation. A gentler scanner means doctors can look when they need to, with less worry about the next scan.",
+   "what": [
+    "Hospitals in China have started using a scanner called the NeuViz P10. It counts single particles of X-ray light, so it can get a clear picture from a smaller dose. The 90% is the highest figure reported, so many scans will save less.",
+    "Two centres in the US, including the Mayo Clinic, also use this kind of scanner. Scans take less time too, so more patients can be seen in a day."
+   ],
+   "who": "Children, and people with long illnesses who are scanned again and again.",
+   "next": "As more companies make them, prices should fall and gentler scans could become normal.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+   "limits": "The 90% is a maximum reported by media, with no independent test in the article."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "debt",
+   "month": "December",
+   "year": 2026,
+   "headline": "UW–Madison will be tuition-free for families earning up to $100,000",
+   "lead": "Four years, $0 tuition",
+   "reason": "at the University of Wisconsin–Madison.",
+   "number": "$0",
+   "numberLabel": "tuition and fees for families earning $100,000 or less",
+   "note": "",
+   "why": "For many families, the price decides whether a child even applies. Taking tuition off the table means talent counts for more than savings.",
+   "what": [
+    "The University of Wisconsin–Madison is raising the income limit for its free tuition promise from $65,000 to $100,000, starting with the 2027-28 school year.",
+    "New students get four years covered, and those who transfer get two. The promise has already paid for 8,462 students since 2018, without using taxpayer money."
+   ],
+   "who": "Wisconsin families earning between $65,000 and $100,000, who missed out under the old limit.",
+   "next": "Graduates who start work without tuition debt can afford a home or a family sooner. Other state universities may feel pressure to follow.",
+   "source": "University of Wisconsin–Madison",
+   "url": "https://news.wisc.edu/wisconsin-students-whose-families-earn-100000-or-less-can-now-attend-uw-madison-tuition-free/",
+   "limits": "Covers tuition and fees. Housing and meals are not mentioned."
+  },
+  {
+   "topic": "Health",
+   "art": "bowl",
+   "month": "December",
+   "year": 2026,
+   "headline": "Food allergies in Australian children have dropped by almost a third",
+   "lead": "31% fewer children",
+   "reason": "have a food allergy at age six, ten years after advice to parents changed.",
+   "number": "31%",
+   "numberLabel": "fewer six-year-olds with a food allergy than before the new advice",
+   "note": "Ask your doctor first if your baby has eczema or a known allergy.",
+   "why": "A food allergy can make every birthday party and school lunch a worry. Thousands of families may now avoid that fear, thanks to a simple change in what babies eat.",
+   "what": [
+    "In 2016, Australia began telling parents to give babies foods like peanut and egg within their first year. Researchers in Melbourne then compared more than 7,200 children from before and after the change.",
+    "Peanut and cashew allergies fell the most. Milk and egg allergies at this age stayed about the same."
+   ],
+   "who": "Young children, and parents who would otherwise check every label and every meal.",
+   "next": "Other countries could see the same drop by helping more parents follow this advice. It needs no new medicine.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+   "limits": "One city. Other causes of allergy exist. Guidance: around 6 months, not before 4 months."
+  }
+ ]
+}

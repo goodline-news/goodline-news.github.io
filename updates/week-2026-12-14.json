@@ -1,0 +1,71 @@
+{
+ "when": "14 to 20 December",
+ "stories": [
+  {
+   "topic": "Easier lives",
+   "art": "bowl",
+   "month": "December",
+   "year": 2026,
+   "headline": "Food banks across the US get $1 billion to spend as they need",
+   "lead": "More than 250 food banks",
+   "reason": "can share in it, with no strings attached.",
+   "number": "$1 billion",
+   "numberLabel": "given to US food banks, free to use however helps most",
+   "note": "",
+   "why": "Food banks usually have to spend donations on set things. This money is theirs to use where hunger is worst, whether that’s fresh food, fridges or drivers.",
+   "what": [
+    "The writer and donor MacKenzie Scott gave $1 billion to the Feeding America network. It’s the largest gift she has made public.",
+    "Most of it goes straight to local food banks, and $75 million goes to the national organisation."
+   ],
+   "who": "Families who run short before the end of the month, and the volunteers who feed them.",
+   "next": "Money without conditions lets local groups plan for years instead of weeks.",
+   "source": "AP News",
+   "url": "https://apnews.com/article/feeding-america-mackenzie-scott-food-banks-e3355407c080440a74eac95c9bee8f4d",
+   "limits": "Federal food aid rules are being tightened at the same time."
+  },
+  {
+   "topic": "Science",
+   "art": "air",
+   "month": "December",
+   "year": 2026,
+   "headline": "The pollution behind acid rain is down 94% in the US and Europe",
+   "lead": "94% cleaner.",
+   "reason": "Sulphur dioxide has almost vanished from the air since its peak.",
+   "number": "94%",
+   "numberLabel": "less sulphur dioxide in the US and EU than at the peak in the 1970s and 80s",
+   "note": "",
+   "why": "This gas damaged lungs, forests and lakes. It’s proof that when countries agree to fix pollution, it can very nearly disappear.",
+   "what": [
+    "Sulphur dioxide is one of the main causes of acid rain. Emissions in the US and EU have fallen by about 94% since the 1970s and 80s.",
+    "Filters on power plant chimneys, cleaner coal and burning less of it did most of the work."
+   ],
+   "who": "Everyone who breathes the air, especially people with asthma.",
+   "next": "The same tools exist for countries where this pollution is still high.",
+   "source": "Our World in Data",
+   "url": "https://ourworldindata.org/data-insights/the-us-and-eu-have-sharply-reduced-emissions-of-sulfur-dioxide-one-of-the-main-causes-of-acid-rain",
+   "limits": "Other parts of the world still emit a lot."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "tools",
+   "month": "November",
+   "year": 2026,
+   "headline": "5,500 people will be trained for clean energy jobs in Massachusetts",
+   "lead": "77 training programmes",
+   "reason": "are getting money to prepare people for skilled work.",
+   "number": "5,500",
+   "numberLabel": "people in Massachusetts will be trained for clean energy work",
+   "note": "",
+   "why": "A skilled trade can change a whole family’s income. These places prepare people for jobs that are growing, not disappearing.",
+   "what": [
+    "The state is sharing $20 million between 77 programmes.",
+    "They include technical schools that train electric vehicle mechanics."
+   ],
+   "who": "Young people choosing a trade, and workers who need a new one.",
+   "next": "Clean energy needs people to install and repair it. Training them locally keeps the wages local too.",
+   "source": "Hoodline",
+   "url": "https://hoodline.com/2026/11/massachusetts-hands-out-20m-to-train-5-500-workers-for-clean-energy-jobs/",
+   "limits": "Training doesn’t guarantee a job."
+  }
+ ]
+}

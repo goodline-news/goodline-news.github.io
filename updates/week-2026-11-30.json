@@ -1,0 +1,115 @@
+{
+ "when": "30 November to 6 December",
+ "stories": [
+  {
+   "topic": "Easier lives",
+   "art": "bus",
+   "month": "November",
+   "year": 2026,
+   "headline": "Half-price travel opens up to 340,000 more New Yorkers",
+   "lead": "340,000 people",
+   "reason": "can now pay half for every subway and bus ride.",
+   "number": "340,000",
+   "numberLabel": "more New Yorkers can now travel for half price",
+   "note": "",
+   "why": "For someone on a low wage, two fares a day add up to a food shop every month. Halving that puts money straight back in their pocket.",
+   "what": [
+    "New York City raised the income limit for its half-price fares.",
+    "A single person earning up to about $32,000 now qualifies, and so does a family of four on about $66,000."
+   ],
+   "who": "Low-paid workers, carers and parents who depend on public transport.",
+   "next": "Cheaper travel makes better jobs, colleges and clinics easier to reach.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/11/30/nyregion/nyc-public-transit-discount-subway-bus-paratransit.html",
+   "limits": "People have to apply to get it."
+  },
+  {
+   "topic": "Health",
+   "art": "mosquito",
+   "month": "November",
+   "year": 2026,
+   "headline": "Malaria falls 83% in a year in the Dominican Republic",
+   "lead": "83% fewer cases",
+   "reason": "thanks to quick testing, treatment and cleaning up mosquito pools.",
+   "number": "83%",
+   "numberLabel": "fewer malaria cases than in the same period last year",
+   "note": "",
+   "why": "Hundreds of people avoided a dangerous fever this year, and it took no new invention. Health workers found cases early and treated them fast.",
+   "what": [
+    "Cases fell from 9.6 to 1.67 for every 100,000 people, comparing the same months of 2025 and 2026.",
+    "Officials credit closer monitoring, fever checks, treatment and clearing the places where mosquitoes breed."
+   ],
+   "who": "Communities near standing water, where malaria spreads most easily.",
+   "next": "With 152 confirmed cases so far this year, ending malaria there completely starts to look possible.",
+   "source": "Dominican Today",
+   "url": "https://dominicantoday.com/dominican-republic-reports-83-drop-in-malaria-incidence-in-2026/",
+   "limits": "One good year can reverse if the work stops."
+  },
+  {
+   "topic": "Science",
+   "art": "heart",
+   "month": "December",
+   "year": 2026,
+   "headline": "Surgeons practised on a printed heart, then fixed a baby’s real one",
+   "lead": "She’s now thriving.",
+   "reason": "The team rehearsed on an exact 3D copy first.",
+   "number": "1 heart",
+   "numberLabel": "printed in 3D so surgeons could rehearse before operating",
+   "note": "",
+   "why": "A baby’s heart is tiny, and surgeons get one chance. Practising on an exact copy let them make their plan before she was on the table.",
+   "what": [
+    "Doctors printed a 3D model of a one-year-old girl’s heart to plan a complex operation.",
+    "Her condition affects about 5 in every 10,000 babies. She’s now doing well."
+   ],
+   "who": "Babies born with rare heart problems, and parents facing a frightening operation.",
+   "next": "As printing gets cheaper, rehearsing on a copy could become normal for difficult surgery.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/cq892gz0e8lo",
+   "limits": "This is one patient’s story."
+  },
+  {
+   "topic": "Science",
+   "art": "lab",
+   "month": "December",
+   "year": 2026,
+   "headline": "A laser cleared prostate cancer in eight of its first ten patients",
+   "lead": "8 out of 10 men",
+   "reason": "had no cancer left in the treated area.",
+   "number": "8 of 10",
+   "numberLabel": "first patients had no cancer left in the treated area",
+   "note": "This is an early trial.",
+   "why": "Prostate cancer treatment can leave men with lasting side effects. A laser that targets only the tumour could treat the cancer and spare the rest.",
+   "what": [
+    "Doctors in London treated ten men with a laser aimed at the tumour itself.",
+    "Eight had no cancer left in the treated area. The other two had a very small amount."
+   ],
+   "who": "Men whose prostate cancer is found before it spreads.",
+   "next": "If larger trials agree, more men could be treated with less damage to their daily lives.",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c6rr4nn47q4lo",
+   "limits": "Ten patients is a very small group."
+  },
+  {
+   "topic": "Health",
+   "art": "elders",
+   "month": "November",
+   "year": 2026,
+   "headline": "The gap in death rates between Black and white Americans has shrunk",
+   "lead": "Down by nearly 70%",
+   "reason": "for Black women since 1993, and by more than half for Black men.",
+   "number": "70%",
+   "numberLabel": "nearly, is how far the excess death rate among Black women fell from 1993 to 2023",
+   "note": "",
+   "why": "Behind that number are people who lived to raise children, retire and meet grandchildren. An unfair gap that once looked permanent is closing.",
+   "what": [
+    "A study compared death rates from 1993 to 2023 and found the excess among Black Americans had fallen sharply.",
+    "Fewer deaths from cancer, heart disease and HIV made the biggest difference."
+   ],
+   "who": "Black families in the US, who have lost relatives too early for generations.",
+   "next": "Knowing what worked shows where to push next to close the rest of the gap.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/11/24/well/black-white-americans-health-death-rates.html",
+   "limits": "The gap still exists."
+  }
+ ]
+}

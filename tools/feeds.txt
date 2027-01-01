@@ -1,0 +1,17 @@
+# One feed per line: name | address. Put # in front to switch one off.
+Positive News | https://www.positive.news/feed/
+Good News Network | https://www.goodnewsnetwork.org/feed/
+Fix the News | https://substack.fixthenews.com/feed
+Reasons to be Cheerful | https://reasonstobecheerful.world/feed/
+Squirrel News | https://squirrel-news.net/feed/
+Science News | https://www.sciencenews.org/feed
+Quanta Magazine | https://www.quantamagazine.org/feed/
+Knowable Magazine | https://knowablemagazine.org/rss
+The Conversation | https://theconversation.com/global/articles.atom
+Our World in Data | https://ourworldindata.org/atom.xml
+NASA | https://www.nasa.gov/feed/
+MIT News | https://news.mit.edu/rss/feed
+UN News health | https://news.un.org/feed/subscribe/en/news/topic/health/feed/rss.xml
+WHO | https://www.who.int/rss-feeds/news-english.xml
+EurekAlert medicine | https://www.eurekalert.org/rss/medicine_and_health.xml
+ScienceDaily health | https://www.sciencedaily.com/rss/top/health.xml

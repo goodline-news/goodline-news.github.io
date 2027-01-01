@@ -1,0 +1,224 @@
+{
+ "when": "Monday 28 December",
+ "stories": [
+  {
+   "topic": "Health",
+   "art": "sea",
+   "month": "December",
+   "year": 2026,
+   "headline": "Clean water, toilets and soap have saved 3.8 million lives",
+   "lead": "285,000 people",
+   "reason": "were saved in 2023 alone. No miracle cure, just the basics.",
+   "number": "3.8 million",
+   "numberLabel": "lives saved since 2000 by better water, toilets and hygiene",
+   "note": "",
+   "why": "These are mostly ordinary illnesses that no longer kill, because a tap runs clean and there is soap beside it. Simple things, paid for and built, keep people alive.",
+   "what": [
+    "A World Health Organization report covering 183 countries looked at deaths linked to unsafe water, sanitation and hygiene. They almost halved between 2000 and 2023."
+   ],
+   "who": "Children and poorer communities, who are hit hardest when water isn’t safe.",
+   "next": "We already know what works, so every new well, pipe and toilet can keep adding to this number.",
+   "source": "Down To Earth",
+   "url": "https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report",
+   "limits": "Unsafe water and sanitation still caused about 1.2 million deaths in 2023, and progress has slowed since 2015."
+  },
+  {
+   "topic": "Health",
+   "art": "lungs",
+   "month": "August",
+   "year": 2026,
+   "headline": "Cleaner air helped London children’s lungs catch up",
+   "lead": "Fewer damaged lungs.",
+   "reason": "Children with impaired lung function fell from 14% to 9% in five years.",
+   "number": "9%",
+   "numberLabel": "of the London children had impaired lung function after five years, down from 14%",
+   "note": "",
+   "why": "Lungs that grow poorly in childhood can cause trouble for life. This study suggests the harm isn’t fixed: when the air gets cleaner, children’s lungs can recover lost ground.",
+   "what": [
+    "Researchers tested more than 3,400 children in London and Luton every year, before and after London began charging the most polluting vehicles to enter the centre.",
+    "London’s children started with smaller lungs. As pollution there fell about twice as fast as in Luton, their lung growth caught up."
+   ],
+   "who": "Children growing up beside busy roads, who breathe traffic fumes on the way to school every day.",
+   "next": "Any city can copy a clean air zone. This gives mayors evidence that the benefit shows up in children’s bodies, not just on pollution charts.",
+   "source": "Queen Mary University of London",
+   "url": "https://www.qmul.ac.uk/news/latest-news/2026/queen-mary-news/pr/introduction-of-londons-ultra-low-emission-zone-linked-to-improved-lung-growth-in-children--.html",
+   "limits": "The study shows a strong link, not final proof. Luton improved a little too, and air in both places is still dirtier than guidelines advise."
+  },
+  {
+   "topic": "Health",
+   "art": "pill",
+   "month": "August",
+   "year": 2026,
+   "headline": "A daily pill nearly doubles typical survival in advanced pancreatic cancer",
+   "lead": "13 months instead of 7",
+   "reason": "in a trial of 500 people with one of the hardest cancers to treat.",
+   "number": "13.2",
+   "numberLabel": "months of typical survival with the pill, compared with 6.7 on chemotherapy",
+   "note": "",
+   "why": "For a cancer where progress is usually counted in weeks, six extra months is a big step. It means birthdays, conversations and time at home, from a tablet taken once a day.",
+   "what": [
+    "US regulators approved the first drug of its kind to block RAS, the faulty protein that drives most pancreatic tumours.",
+    "In a trial of 500 people whose cancer had already been treated, those on the pill typically lived 13.2 months. Those on standard chemotherapy lived 6.7."
+   ],
+   "who": "Adults whose pancreatic cancer has spread and who have already had treatment, or can’t have combination chemotherapy.",
+   "next": "Faulty RAS drives other cancers too. Showing that it can be blocked in patients opens the door to trying the same idea elsewhere.",
+   "source": "US Food and Drug Administration",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer",
+   "limits": "It isn’t a cure. Side effects include rash, diarrhoea and mouth sores, and some can be serious. The approval covers the US."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "debt",
+   "month": "December",
+   "year": 2026,
+   "headline": "A church raises enough to wipe out $2.5 million of medical debt",
+   "lead": "Every $1 clears about $100",
+   "reason": "of bills people couldn’t pay.",
+   "number": "$100",
+   "numberLabel": "of medical debt disappears for roughly every $1 given",
+   "note": "",
+   "why": "A hospital bill can follow a family for years. For these households the debt is simply gone, and they don’t have to pay anything back.",
+   "what": [
+    "A church in Columbia, South Carolina, set out to raise $25,000 before Christmas. It passed that in just over a month and was close to $30,000.",
+    "The money goes to a charity that buys unpaid medical bills from hospitals for a tiny part of their value, then cancels them. Two members started the drive after losing their adult son."
+   ],
+   "who": "Local people with medical bills they can’t afford. The area has more than $31 million of debt that could be cleared this way.",
+   "next": "Any club, school or workplace could do the same. A few hundred dollars is enough to clear tens of thousands.",
+   "source": "Cola Daily",
+   "url": "https://www.coladaily.com/communities/columbia-church-leading-medical-debt-relief-campaign/article_30c7766f-0cf1-4335-ab86-487f41f62c57.html",
+   "limits": "It clears old bills, but it doesn’t change what caused them."
+  },
+  {
+   "topic": "Science",
+   "art": "town",
+   "month": "August",
+   "year": 2026,
+   "headline": "Batteries are making solar power work after dark",
+   "lead": "A third of new solar",
+   "reason": "can now be saved for the hours when the sun is down.",
+   "number": "34%",
+   "numberLabel": "of new solar power, on average, can now be moved to hours without sun",
+   "note": "",
+   "why": "The oldest argument against solar is that the sun sets. Batteries are answering it, which means cleaner power in the evening, when people cook, wash and heat their homes.",
+   "what": [
+    "Energy researchers at Ember estimate that the world added 50% more battery storage in 2026 than the year before.",
+    "That’s enough to shift about a third of new solar power into darker hours. In Bulgaria it’s about three quarters."
+   ],
+   "who": "Anyone who uses electricity in the evening, especially in places that burn expensive imported fuel after sunset.",
+   "next": "Cheaper, steadier clean power could mean lower bills, fewer power cuts and less smoke near homes.",
+   "source": "Ember",
+   "url": "https://ember-energy.org/app/uploads/2026/08/Report-PDF-Batteries-have-unlocked-the-new-era-of-anytime-solar.pdf",
+   "limits": "These are estimates, and they cover newly built solar, not all of it."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "bus",
+   "month": "August",
+   "year": 2026,
+   "headline": "Porto makes buses, trams and trains free for everyone who lives there",
+   "lead": "€0 to get to work,",
+   "reason": "school or the doctor, for every resident.",
+   "number": "€0",
+   "numberLabel": "is what residents now pay to ride Porto’s buses, trams and trains",
+   "note": "",
+   "why": "When money is tight, a ticket can decide whether someone takes a job or keeps a doctor’s appointment. In Porto, that choice is gone.",
+   "what": [
+    "Portugal’s second-largest city now lets residents ride public transport for free. The city council pays, at an estimated €25 million a year.",
+    "It builds on a national scheme that already covered people aged 23 and under."
+   ],
+   "who": "Low-income workers, older people and parents, for whom daily fares add up fastest.",
+   "next": "If more people leave the car at home, everyone gets quieter streets and cleaner air, including those who never take the bus.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-34-of-2026/",
+   "limits": "Only residents ride free, and the city is still discussing how to fund it. A higher tourist tax is one idea."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "chair",
+   "month": "August",
+   "year": 2026,
+   "headline": "Ireland gives people the right to get their things repaired",
+   "lead": "Fix it, don’t replace it.",
+   "reason": "Phones, washing machines and vacuum cleaners are all covered.",
+   "number": "Repair",
+   "numberLabel": "is now a right for phones, washing machines and other household goods",
+   "note": "",
+   "why": "A broken washing machine shouldn’t mean finding the money for a new one. This law makes repair a real option again.",
+   "what": [
+    "Right-to-repair rules took effect in Ireland in late August. They come from a European Union law and cover common household appliances and electronics.",
+    "An online directory to help people find repairers across Europe is planned for 2027."
+   ],
+   "who": "Households on a budget, and small local repair shops that could get more work.",
+   "next": "Things that last longer save families money and cut waste. The EU expects the rules to add €4.8 billion to the economy.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-35-of-2026/",
+   "limits": "The €4.8 billion is a forecast. How much people save will depend on what repairs cost."
+  },
+  {
+   "topic": "Easier lives",
+   "art": "orchard",
+   "month": "November",
+   "year": 2026,
+   "headline": "Families in Sri Lanka return to land that was full of landmines",
+   "lead": "90% less danger",
+   "reason": "from mines, according to the US embassy, which helped pay for the clearance.",
+   "number": "90%",
+   "numberLabel": "less threat from landmines, according to the US embassy in Sri Lanka",
+   "note": "",
+   "why": "A field you can’t walk on can’t feed anyone. Clearing it lets families go home, farmers plant again and children play outside safely.",
+   "what": [
+    "At a donor conference in November, a US embassy official said 24 years of support had cut Sri Lanka’s landmine threat by 90%.",
+    "The US has given more than $130 million, and Sri Lanka will lead the last stage of the work."
+   ],
+   "who": "Families who were forced from their homes by war, and farmers whose land was too dangerous to use.",
+   "next": "Land that’s safe again can bring back food, income and whole villages. Sri Lanka could one day be declared free of mines.",
+   "source": "CounterPoint",
+   "url": "https://counterpoint.lk/us-assistance-cuts-lanka-s-mine-threat-by-90-us-embassy/",
+   "limits": "The 90% figure comes from a country that funded the work, and the report gives no independent check."
+  },
+  {
+   "topic": "Science",
+   "art": "vaccine",
+   "month": "December",
+   "year": 2026,
+   "headline": "A vaccine made for one patient at a time helps keep skin cancer away",
+   "lead": "82% were cancer-free",
+   "reason": "after two years, compared with 70% without it.",
+   "number": "82%",
+   "numberLabel": "were alive with no sign of the cancer returning after two years, compared with 70% without the vaccine",
+   "note": "",
+   "why": "After cancer surgery, the fear is that it comes back. This vaccine teaches a person’s own immune system to recognise their own tumour, and fewer people had to hear that news again.",
+   "what": [
+    "Each dose is built from the DNA of the patient’s own tumour. In a trial of 1,137 people with melanoma, it was given after surgery alongside an existing immune treatment.",
+    "US regulators agreed in December to review it faster than usual, with a decision expected by the end of June 2027."
+   ],
+   "who": "People who have had surgery for serious melanoma and face a high risk of it returning.",
+   "next": "The same approach is being tested on other cancers, with early promise in bladder cancer. Treatment could become as individual as the tumour.",
+   "source": "PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+   "limits": "It isn’t approved yet, and the trial hasn’t shown that people live longer overall. The companies that make it paid for the study."
+  },
+  {
+   "topic": "Science",
+   "art": "cells",
+   "month": "December",
+   "year": 2026,
+   "headline": "A one-time gene fix stopped the worst pain of sickle cell disease",
+   "lead": "Zero severe pain crises",
+   "reason": "were reported once patients’ repaired cells took hold. Before, they had about six in two years.",
+   "number": "0",
+   "numberLabel": "severe pain crises reported after the repaired cells took hold",
+   "note": "This is an early trial.",
+   "why": "Sickle cell pain can strike without warning, again and again, from childhood. In this early trial, people who knew that life went months without a single severe episode, and some have now passed two years.",
+   "what": [
+    "Doctors collected each patient’s own blood-forming cells, corrected faulty letters in the DNA and put the cells back. The repaired cells are designed to make normal red blood cells instead of the curved ones that block blood vessels.",
+    "49 teenagers and young adults took part at 18 US centres. Six months on, all of them had healthy haemoglobin levels, and they reported less pain and less tiredness."
+   ],
+   "who": "People with severe sickle cell disease, the most common inherited blood disorder. In the US it affects about 1 in 365 Black babies.",
+   "next": "If the results last, one treatment could replace years of emergencies. The same way of correcting DNA could then be tried on other inherited diseases.",
+   "source": "American Society of Hematology",
+   "url": "https://www.hematology.org/News-and-Media/Press-Releases/2026/Base-Editing-Treatment-for-Sickle-Cell-Disease-Significantly-Reduces-Severe-Pain-Episodes",
+   "limits": "It’s an early trial paid for by the treatment’s maker, and it isn’t approved. Patients need strong chemotherapy first, and one died from complications of it."
+  }
+ ]
+}
